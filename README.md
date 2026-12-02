@@ -28,7 +28,7 @@
 
 - [STORY_BIBLE.md](STORY_BIBLE.md) —— 五卷十八章总纲、科学防穿帮底座、「决定论 vs 宿命论」全书交锋图谱与开篇文风标尺
 - [wiki/index.md](wiki/index.md) —— 动态世界状态机（人物档案、信息差边界、事件时间线、伏笔线索状态机）
-- [wiki/visual-bible.md](wiki/visual-bible.md) —— 视觉设定集（6 位核心角色立绘 + 5 张关键情节概念剧照 + [8s Seedance 2.5 概念预告短片](assets/scenes/teaser-bubble-constant.mp4) + [即梦在线画布](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
+- [wiki/visual-bible.md](wiki/visual-bible.md) —— 视觉设定集（6 位核心角色立绘 + 5 张关键情节概念剧照 + [20s 院线级五幕概念预告片（Seedance 2.5）](assets/scenes/trailer-bubble-constant-20s.mp4) + [即梦在线画布](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
 - [style/contract.md](style/contract.md) —— 团队文风契约与硬科幻物理自洽红线
 - [AGENTS.md](AGENTS.md) & [SCHEMA.md](SCHEMA.md) —— 多智能体分层读写权限与数据模板定义
 
