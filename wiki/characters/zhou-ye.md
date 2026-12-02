@@ -7,6 +7,7 @@
 | id | `zhou-ye` |
 | 姓名 / 别名 | 周野 |
 | 身份标签 | 正式设定（设计）／正文事实（第2–5章登场、第6章仅回忆） |
+| 视觉设定 | [立绘](../../assets/characters/zhou-ye.jpg)（即梦节点 `node_kk62dcmppb`，见 [视觉设定集](../visual-bible.md)） |
 
 ---
 

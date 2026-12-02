@@ -7,6 +7,7 @@
 | id | `shen-huai-an` |
 | 姓名 / 别名 | 沈怀安 |
 | 身份标签 | 正式设定（设计）／正文事实（第1章发布会露声、第二卷第5章首次上门、第6章摊牌） |
+| 视觉设定 | [立绘](../../assets/characters/shen-huai-an.jpg)（即梦节点 `node_7g3qyv00es`，见 [视觉设定集](../visual-bible.md)） |
 
 ---
 

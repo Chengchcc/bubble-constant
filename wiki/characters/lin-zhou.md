@@ -7,6 +7,7 @@
 | id | `lin-zhou` |
 | 姓名 / 别名 | 林舟；系里私称「AI 放射科民工」 |
 | 身份标签 | 正式设定（设计）／正文事实（第1–4章 + 第二卷第5–6章已发生） |
+| 视觉设定 | [立绘](../../assets/characters/lin-zhou.jpg)（即梦节点 `node_2dkhxkvnd8`，见 [视觉设定集](../visual-bible.md)） |
 
 ---
 
