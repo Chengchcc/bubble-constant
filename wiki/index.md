@@ -14,6 +14,7 @@
 | `events/` | 事件（时间、地点、参与人、影响） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) |
 | `threads/` | 线索/伏笔/母题（首埋—回收追踪） | 见下「线索索引」 |
 | `chapter-briefs/` | 章节包（本章目标、认知、允许线索、秘密、禁止项、新增事实） | 模板 `_template.md`；第1–4章 `outline/vol1-ch0{1,2,3,4}-chapter-brief.md` · 第5–8章 `outline/vol2-ch0{5,6,7,8}-chapter-brief.md` |
+| `visual-bible.md` | 视觉设定集（6 位角色立绘 + 5 张关键情节剧照 + 即梦锁定 Node ID） | [视觉设定集](visual-bible.md) · 图片资产 [`assets/`](../assets/) |
 
 ## 线索索引
 
