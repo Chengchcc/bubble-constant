@@ -20,7 +20,7 @@
 
 ### 第 1 章已埋（8 条，状态随第2–10章推进）
 
-- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch8 41 只形态各异；ch10 不动，不出现 99.99%）**
+- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch8 41 只形态各异；ch9 地球物理全反；ch10 不动，不出现 99.99%）**
 - [`topology-99-99`](threads/topology-99-99.md) 拓扑同构率 99.99% — reinforced（ch4；ch10 不动，与 99.98/99.95 严格区分）
 - [`buyout-124000`](threads/buyout-124000.md) 十二万四买断津贴 — **reinforced（ch10 账仍 36,000，只再烧两百字电费）**
 - [`unknown-call-0005`](threads/unknown-call-0005.md) 凌晨 00:05 陌生来电 — resolved（ch2）
@@ -73,8 +73,9 @@
 - [`trefoil-brain`](threads/trefoil-brain.md) 3 号三叶结脑 — **reinforced（ch10 局部兑现 99.95%，更深含义仍封存）**
 - [`no-response-night`](threads/no-response-night.md) 雷雨夜合闸，天亮无事 — planted（ch8；ch10 不动）
 
-### 第 9 章（第三卷）新增（2 条）
+### 第 9 章（第三卷）新增（3 条）
 
+- [`earth-physics-fail`](threads/earth-physics-fail.md) 十二段地球实拍考试集体失败 — planted（ch9，1 号 11.4%/无一过线）
 - [`lakeside-array-drive`](threads/lakeside-array-drive.md) 冷湖原始阵列硬盘与旧阵列柜接口 — **reinforced（ch10 盘读出，但只有最后一段）**
 - [`midnight-format-deadline`](threads/midnight-format-deadline.md) 今天中午十二点的清库死线 — **reinforced（ch10 签完七点前上路，夜里封山就绕）**
 
