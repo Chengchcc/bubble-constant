@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:52:54.881Z",
+  "updatedAt": "2026-12-02T13:27:46.983Z",
   "baselineChapter": "vol1-ch01",
   "chapters": [
     {
@@ -20,11 +20,6 @@
         "ba": 2,
         "ta": 0,
         "xiang": 2
-      },
-      "motifs": {
-        "topology": 14,
-        "smallLedger": 16,
-        "erasure": 1
       }
     },
     {
@@ -45,11 +40,6 @@
         "ba": 0,
         "ta": 0,
         "xiang": 3
-      },
-      "motifs": {
-        "topology": 7,
-        "smallLedger": 17,
-        "erasure": 4
       }
     },
     {
@@ -70,11 +60,6 @@
         "ba": 1,
         "ta": 0,
         "xiang": 3
-      },
-      "motifs": {
-        "topology": 15,
-        "smallLedger": 13,
-        "erasure": 3
       }
     },
     {
@@ -95,11 +80,6 @@
         "ba": 0,
         "ta": 0,
         "xiang": 3
-      },
-      "motifs": {
-        "topology": 33,
-        "smallLedger": 7,
-        "erasure": 3
       }
     },
     {
@@ -120,11 +100,6 @@
         "ba": 1,
         "ta": 0,
         "xiang": 2
-      },
-      "motifs": {
-        "topology": 13,
-        "smallLedger": 5,
-        "erasure": 18
       }
     },
     {
@@ -145,11 +120,6 @@
         "ba": 2,
         "ta": 2,
         "xiang": 3
-      },
-      "motifs": {
-        "topology": 24,
-        "smallLedger": 18,
-        "erasure": 5
       }
     },
     {
@@ -170,11 +140,6 @@
         "ba": 0,
         "ta": 2,
         "xiang": 3
-      },
-      "motifs": {
-        "topology": 19,
-        "smallLedger": 29,
-        "erasure": 6
       }
     },
     {
@@ -195,11 +160,6 @@
         "ba": 0,
         "ta": 0,
         "xiang": 4
-      },
-      "motifs": {
-        "topology": 4,
-        "smallLedger": 5,
-        "erasure": 2
       }
     },
     {
@@ -220,11 +180,6 @@
         "ba": 3,
         "ta": 0,
         "xiang": 3
-      },
-      "motifs": {
-        "topology": 3,
-        "smallLedger": 35,
-        "erasure": 10
       }
     },
     {
@@ -245,11 +200,26 @@
         "ba": 3,
         "ta": 0,
         "xiang": 4
+      }
+    },
+    {
+      "chapterId": "vol3-ch11",
+      "chars": 5024,
+      "paras": 61,
+      "avgPara": 82.4,
+      "avgSent": 28.6,
+      "stdSent": 16.4,
+      "dialogParaPct": 36.1,
+      "sensoryPer1k": {
+        "visual": 24.8,
+        "auditory": 9.9,
+        "tactile": 9.7
       },
-      "motifs": {
-        "topology": 3,
-        "smallLedger": 29,
-        "erasure": 16
+      "westernized": {
+        "bei": 0,
+        "ba": 6,
+        "ta": 0,
+        "xiang": 1
       }
     }
   ]
