@@ -1,0 +1,518 @@
+{
+  "generatedAt": "2026-12-02",
+  "baselineChapter": "vol1-ch01",
+  "chapters": [
+    {
+      "chapterId": "vol1-ch01",
+      "chars": 4293,
+      "paras": 56,
+      "avgPara": 76.7,
+      "stdPara": 50.7,
+      "avgSent": 31.3,
+      "stdSent": 19.7,
+      "shortSentPct": 5.3,
+      "longSentPct": 33.8,
+      "dialogParaPct": 44.6,
+      "dialogCharPct": 19.3,
+      "avgQuoteLen": 31.9,
+      "dashPer1k": 0.0,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 1,
+        "ba": 2,
+        "ta": 0,
+        "xiang": 2
+      },
+      "sensoryPer1k": {
+        "visual": 17.7,
+        "auditory": 6.6,
+        "tactile": 6.9,
+        "olfactory": 0.3
+      },
+      "props": {
+        "纸环/胶带": 2,
+        "平板/手机": 7,
+        "眼镜": 2
+      },
+      "motifs": {
+        "拓扑/手性": 20,
+        "小账/现实代价": 11,
+        "噪点/擦除": 0
+      },
+      "cast": {
+        "林舟": 20,
+        "沈怀安": 2
+      },
+      "lastParaChars": 43
+    },
+    {
+      "chapterId": "vol1-ch02",
+      "chars": 4019,
+      "paras": 37,
+      "avgPara": 108.6,
+      "stdPara": 37.0,
+      "avgSent": 42.2,
+      "stdSent": 23.1,
+      "shortSentPct": 1.1,
+      "longSentPct": 54.8,
+      "dialogParaPct": 70.3,
+      "dialogCharPct": 47.9,
+      "avgQuoteLen": 56.6,
+      "dashPer1k": 0.0,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 2,
+        "ta": 0,
+        "xiang": 3
+      },
+      "sensoryPer1k": {
+        "visual": 20.8,
+        "auditory": 7.7,
+        "tactile": 14.0,
+        "olfactory": 3.4
+      },
+      "props": {
+        "啤酒": 2,
+        "咖啡/美式": 4,
+        "平板/手机": 6
+      },
+      "motifs": {
+        "拓扑/手性": 12,
+        "小账/现实代价": 9,
+        "噪点/擦除": 3
+      },
+      "cast": {
+        "林舟": 19,
+        "苏漫": 13,
+        "周野": 8
+      },
+      "lastParaChars": 58
+    },
+    {
+      "chapterId": "vol1-ch03",
+      "chars": 3544,
+      "paras": 35,
+      "avgPara": 101.3,
+      "stdPara": 37.9,
+      "avgSent": 44.4,
+      "stdSent": 26.9,
+      "shortSentPct": 2.6,
+      "longSentPct": 59.0,
+      "dialogParaPct": 34.3,
+      "dialogCharPct": 19.0,
+      "avgQuoteLen": 37.3,
+      "dashPer1k": 0.0,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 1,
+        "ta": 1,
+        "xiang": 3
+      },
+      "sensoryPer1k": {
+        "visual": 27.8,
+        "auditory": 6.3,
+        "tactile": 13.6,
+        "olfactory": 0.3
+      },
+      "props": {
+        "咖啡/美式": 1,
+        "纸环/胶带": 7,
+        "硬盘/U盘": 3
+      },
+      "motifs": {
+        "拓扑/手性": 17,
+        "小账/现实代价": 0,
+        "噪点/擦除": 2
+      },
+      "cast": {
+        "林舟": 14,
+        "苏漫": 13,
+        "周野": 9
+      },
+      "lastParaChars": 67
+    },
+    {
+      "chapterId": "vol1-ch04",
+      "chars": 3531,
+      "paras": 36,
+      "avgPara": 98.1,
+      "stdPara": 35.6,
+      "avgSent": 43.7,
+      "stdSent": 22.9,
+      "shortSentPct": 1.3,
+      "longSentPct": 54.4,
+      "dialogParaPct": 50.0,
+      "dialogCharPct": 16.9,
+      "avgQuoteLen": 26.0,
+      "dashPer1k": 0.28,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 0,
+        "ta": 0,
+        "xiang": 3
+      },
+      "sensoryPer1k": {
+        "visual": 31.8,
+        "auditory": 6.5,
+        "tactile": 11.6,
+        "olfactory": 0.3
+      },
+      "props": {
+        "纸环/胶带": 3
+      },
+      "motifs": {
+        "拓扑/手性": 39,
+        "小账/现实代价": 0,
+        "噪点/擦除": 0
+      },
+      "cast": {
+        "林舟": 17,
+        "苏漫": 10,
+        "周野": 7
+      },
+      "lastParaChars": 78
+    },
+    {
+      "chapterId": "vol2-ch05",
+      "chars": 3859,
+      "paras": 38,
+      "avgPara": 101.6,
+      "stdPara": 62.8,
+      "avgSent": 43.9,
+      "stdSent": 33.5,
+      "shortSentPct": 5.8,
+      "longSentPct": 50.0,
+      "dialogParaPct": 57.9,
+      "dialogCharPct": 32.0,
+      "avgQuoteLen": 45.7,
+      "dashPer1k": 0.0,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 1,
+        "ta": 0,
+        "xiang": 2
+      },
+      "sensoryPer1k": {
+        "visual": 25.2,
+        "auditory": 7.3,
+        "tactile": 18.3,
+        "olfactory": 0.4
+      },
+      "props": {
+        "咖啡/美式": 1,
+        "硬盘/U盘": 2,
+        "平板/手机": 9
+      },
+      "motifs": {
+        "拓扑/手性": 13,
+        "小账/现实代价": 0,
+        "噪点/擦除": 8
+      },
+      "cast": {
+        "林舟": 21,
+        "苏漫": 5,
+        "周野": 7,
+        "沈怀安": 2
+      },
+      "lastParaChars": 6
+    },
+    {
+      "chapterId": "vol2-ch06",
+      "chars": 4767,
+      "paras": 41,
+      "avgPara": 116.3,
+      "stdPara": 64.4,
+      "avgSent": 40.5,
+      "stdSent": 24.3,
+      "shortSentPct": 4.3,
+      "longSentPct": 52.2,
+      "dialogParaPct": 65.9,
+      "dialogCharPct": 34.5,
+      "avgQuoteLen": 47.0,
+      "dashPer1k": 0.21,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 2,
+        "ta": 2,
+        "xiang": 3
+      },
+      "sensoryPer1k": {
+        "visual": 23.9,
+        "auditory": 5.5,
+        "tactile": 9.0,
+        "olfactory": 0.6
+      },
+      "props": {
+        "咖啡/美式": 3,
+        "纸环/胶带": 6,
+        "平板/手机": 4
+      },
+      "motifs": {
+        "拓扑/手性": 25,
+        "小账/现实代价": 8,
+        "噪点/擦除": 5
+      },
+      "cast": {
+        "林舟": 25,
+        "苏漫": 5,
+        "周野": 2,
+        "沈怀安": 19
+      },
+      "lastParaChars": 113
+    },
+    {
+      "chapterId": "vol2-ch07",
+      "chars": 4403,
+      "paras": 65,
+      "avgPara": 67.7,
+      "stdPara": 17.2,
+      "avgSent": 20.8,
+      "stdSent": 9.9,
+      "shortSentPct": 7.4,
+      "longSentPct": 9.4,
+      "dialogParaPct": 47.7,
+      "dialogCharPct": 19.0,
+      "avgQuoteLen": 16.1,
+      "dashPer1k": 0.23,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 1,
+        "ba": 1,
+        "ta": 2,
+        "xiang": 3
+      },
+      "sensoryPer1k": {
+        "visual": 25.7,
+        "auditory": 5.4,
+        "tactile": 6.2,
+        "olfactory": 1.7
+      },
+      "props": {
+        "纸环/胶带": 1,
+        "平板/手机": 2,
+        "泡面/纸箱": 2
+      },
+      "motifs": {
+        "拓扑/手性": 24,
+        "小账/现实代价": 24,
+        "噪点/擦除": 2
+      },
+      "cast": {
+        "林舟": 42,
+        "苏漫": 43,
+        "沈怀安": 3
+      },
+      "lastParaChars": 89
+    },
+    {
+      "chapterId": "vol2-ch08",
+      "chars": 4301,
+      "paras": 55,
+      "avgPara": 78.2,
+      "stdPara": 17.0,
+      "avgSent": 20.4,
+      "stdSent": 10.6,
+      "shortSentPct": 7.0,
+      "longSentPct": 8.5,
+      "dialogParaPct": 38.2,
+      "dialogCharPct": 12.1,
+      "avgQuoteLen": 10.8,
+      "dashPer1k": 0.0,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 0,
+        "ta": 0,
+        "xiang": 4
+      },
+      "sensoryPer1k": {
+        "visual": 35.8,
+        "auditory": 15.1,
+        "tactile": 9.3,
+        "olfactory": 0.3
+      },
+      "props": {},
+      "motifs": {
+        "拓扑/手性": 20,
+        "小账/现实代价": 11,
+        "噪点/擦除": 0
+      },
+      "cast": {
+        "林舟": 47,
+        "苏漫": 34
+      },
+      "lastParaChars": 61
+    },
+    {
+      "chapterId": "vol3-ch09",
+      "chars": 4258,
+      "paras": 53,
+      "avgPara": 80.3,
+      "stdPara": 17.2,
+      "avgSent": 18.6,
+      "stdSent": 10.7,
+      "shortSentPct": 16.1,
+      "longSentPct": 9.7,
+      "dialogParaPct": 47.2,
+      "dialogCharPct": 18.8,
+      "avgQuoteLen": 12.5,
+      "dashPer1k": 0.0,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 5,
+        "ta": 0,
+        "xiang": 3
+      },
+      "sensoryPer1k": {
+        "visual": 25.3,
+        "auditory": 6.2,
+        "tactile": 10.0,
+        "olfactory": 0.3
+      },
+      "props": {
+        "啤酒": 8,
+        "硬盘/U盘": 19,
+        "泡面/纸箱": 5
+      },
+      "motifs": {
+        "拓扑/手性": 7,
+        "小账/现实代价": 25,
+        "噪点/擦除": 9
+      },
+      "cast": {
+        "林舟": 33,
+        "苏漫": 43,
+        "周野": 38
+      },
+      "lastParaChars": 38
+    },
+    {
+      "chapterId": "vol3-ch10",
+      "chars": 4098,
+      "paras": 63,
+      "avgPara": 65.0,
+      "stdPara": 17.4,
+      "avgSent": 20.9,
+      "stdSent": 11.5,
+      "shortSentPct": 12.8,
+      "longSentPct": 11.8,
+      "dialogParaPct": 38.1,
+      "dialogCharPct": 15.5,
+      "avgQuoteLen": 14.8,
+      "dashPer1k": 0.24,
+      "bannedAi": 0,
+      "bannedAiWords": [],
+      "silenceCrutches": 0,
+      "westernized": {
+        "bei": 0,
+        "ba": 3,
+        "ta": 0,
+        "xiang": 4
+      },
+      "sensoryPer1k": {
+        "visual": 37.8,
+        "auditory": 1.7,
+        "tactile": 7.6,
+        "olfactory": 0.0
+      },
+      "props": {
+        "硬盘/U盘": 7,
+        "泡面/纸箱": 3
+      },
+      "motifs": {
+        "拓扑/手性": 14,
+        "小账/现实代价": 7,
+        "噪点/擦除": 10
+      },
+      "cast": {
+        "林舟": 36,
+        "苏漫": 29,
+        "周野": 32
+      },
+      "lastParaChars": 74
+    }
+  ],
+  "crossChapterRepeats": [
+    {
+      "phrase": "的单向半扭环",
+      "chapters": [
+        "vol1-ch01",
+        "vol1-ch03",
+        "vol1-ch04",
+        "vol2-ch06"
+      ]
+    },
+    {
+      "phrase": "低头看了一眼",
+      "chapters": [
+        "vol1-ch01",
+        "vol1-ch02",
+        "vol1-ch03"
+      ]
+    },
+    {
+      "phrase": "十七只结还在",
+      "chapters": [
+        "vol2-ch08",
+        "vol3-ch09",
+        "vol3-ch10"
+      ]
+    },
+    {
+      "phrase": "在水泥地上刮",
+      "chapters": [
+        "vol2-ch07",
+        "vol3-ch09",
+        "vol3-ch10"
+      ]
+    },
+    {
+      "phrase": "的莫比乌斯纸",
+      "chapters": [
+        "vol1-ch01",
+        "vol1-ch04",
+        "vol2-ch06"
+      ]
+    },
+    {
+      "phrase": "腿在水泥地上",
+      "chapters": [
+        "vol2-ch07",
+        "vol3-ch09",
+        "vol3-ch10"
+      ]
+    },
+    {
+      "phrase": "莫比乌斯纸环",
+      "chapters": [
+        "vol1-ch01",
+        "vol1-ch04",
+        "vol2-ch06"
+      ]
+    }
+  ]
+}
