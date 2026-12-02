@@ -67,3 +67,12 @@
 - **画面**：极寒深夜书房月光，窗玻璃六角六十度对称生长的六瓣霜花、指尖纸质莫比乌斯环与暗处桌上未签字的《劳动合同》。
 
 ![第16章·寒夜窗上的第六瓣霜花](../assets/scenes/ch16-sixth-frost-petal.jpg)
+
+---
+
+## 四、概念预告短片（Seedance 2.5 · 720P · 8s · 含配乐）
+
+- **画布节点**：`node_fjn007c2gj`（[即梦在线画布预览](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
+- **首尾帧连线**：`node_0m6x0g0xqh`（第 1 章·深夜叠图半扭环）→ `node_t8ewdwseqk`（第 12 章·十八亿光年的气泡墙）
+- **镜头演进**：深夜机房推镜切入金色莫比乌斯半扭环 → 穿越发光星云粒子漩涡拉升至宇宙尺度 → 缓缓后拉落幅于青海冷湖高原天文台黎明主控厅四人仰望气泡墙（带低沉科幻环境音效）。
+- **本地视频文件**：[`assets/scenes/teaser-bubble-constant.mp4`](../assets/scenes/teaser-bubble-constant.mp4)
