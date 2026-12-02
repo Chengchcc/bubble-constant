@@ -27,5 +27,35 @@
 
 - [STORY_BIBLE.md](STORY_BIBLE.md) —— 五卷十八章总纲、科学防穿帮底座、「决定论 vs 宿命论」全书交锋图谱与开篇文风标尺
 - [wiki/index.md](wiki/index.md) —— 动态世界状态机（人物档案、信息差边界、事件时间线、伏笔线索状态机）
+- [wiki/visual-bible.md](wiki/visual-bible.md) —— 视觉设定集（6 位核心角色立绘 + 5 张关键情节概念剧照 + [即梦在线画布](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
 - [style/contract.md](style/contract.md) —— 团队文风契约与硬科幻物理自洽红线
 - [AGENTS.md](AGENTS.md) & [SCHEMA.md](SCHEMA.md) —— 多智能体分层读写权限与数据模板定义
+
+---
+
+## 视觉设定预览（CrewDesk `美术设定` Worker · Seedream 5.5 2K）
+
+> 全部 6 位角色与 5 个关键情节概念图见 [wiki/visual-bible.md](wiki/visual-bible.md)；关键情节图均显式引用角色节点生成以锁定人脸与服饰一致性。
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="assets/characters/lin-zhou.jpg" alt="林舟" /><br/><b>林舟</b> · AI 可解释性青年教师</td>
+    <td align="center" width="33%"><img src="assets/characters/su-man.jpg" alt="苏漫" /><br/><b>苏漫</b> · 前后训练核心工程师</td>
+    <td align="center" width="33%"><img src="assets/characters/shen-huai-an.jpg" alt="沈怀安" /><br/><b>沈怀安</b> · 对齐与安全首席科学家</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/characters/zhou-ye.jpg" alt="周野" /><br/><b>周野</b> · 深空巡天博后</td>
+    <td align="center"><img src="assets/characters/tang-tang.jpg" alt="唐棠" /><br/><b>唐棠</b> · 结构生物学博后</td>
+    <td align="center"><img src="assets/characters/chen-jingming.jpg" alt="陈景明" /><br/><b>陈景明</b> · 冷湖高原天文台前辈</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/scenes/ch08-topology-zoo.jpg" alt="第8章·地下室拓扑动物园" width="100%" /><br/>
+  <sub>第二卷第 8 章 · 地下室里的拓扑动物园（引用林舟 + 苏漫节点）</sub>
+</p>
+
+<p align="center">
+  <img src="assets/scenes/ch12-bubble-wall.jpg" alt="第12章·十八亿光年的气泡墙" width="100%" /><br/>
+  <sub>第三卷第 12 章概念图 · 十八亿光年的气泡墙（引用陈景明 + 林舟 + 苏漫 + 周野节点）</sub>
+</p>
