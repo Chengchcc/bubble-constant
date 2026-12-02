@@ -70,9 +70,15 @@
 
 ---
 
-## 四、概念预告短片（Seedance 2.5 · 720P · 8s · 含配乐）
+## 四、概念预告短片（Seedance 2.5 · 720P · 含配音与音效）
 
+### 1. 院线级五幕概念预告片（20s · `m2v` 7 图多模态参考 · 主推）
+- **画布节点**：`node_77ms96cpz4`（[即梦在线画布预览](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
+- **引用节点**：`node_0m6x0g0xqh`（Ch.1）· `node_az4yw3zzj9`（苏漫）· `node_7g3qyv00es`（沈怀安）· `node_sgw2v07xx7`（Ch.8）· `node_2af54nhcbe`（Ch.10）· `node_t8ewdwseqk`（Ch.12）· `node_4gnjpt1ayf`（Ch.16）
+- **五幕剪辑**：红队警报咬死半扭环 → 苏漫折环 / 沈怀安护栏警告 → 闪电劈亮 24 卡拓扑动物园 / 慢镜啤酒罐砸地爆沫 + 平环骤绿 → 冷湖 4000m 十八亿光年气泡墙揭秘 → 骤静六瓣霜花 + 黑屏银白片名《气泡常量》。
+- **本地视频文件**：[`assets/scenes/trailer-bubble-constant-20s.mp4`](../assets/scenes/trailer-bubble-constant-20s.mp4)
+
+### 2. 首尾帧概念先导片（8s · `first_last_frame`）
 - **画布节点**：`node_fjn007c2gj`（[即梦在线画布预览](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
 - **首尾帧连线**：`node_0m6x0g0xqh`（第 1 章·深夜叠图半扭环）→ `node_t8ewdwseqk`（第 12 章·十八亿光年的气泡墙）
-- **镜头演进**：深夜机房推镜切入金色莫比乌斯半扭环 → 穿越发光星云粒子漩涡拉升至宇宙尺度 → 缓缓后拉落幅于青海冷湖高原天文台黎明主控厅四人仰望气泡墙（带低沉科幻环境音效）。
 - **本地视频文件**：[`assets/scenes/teaser-bubble-constant.mp4`](../assets/scenes/teaser-bubble-constant.mp4)
