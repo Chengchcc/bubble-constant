@@ -30,5 +30,5 @@
 - 关联人物：`zhou-ye`、`lin-zhou`、`su-man`、`chen-jingming`（ch11 正式出场）
 - 关联事件：`vol3-ch09`、`vol3-ch10`、`vol3-ch11`
 - 关联线索：`midnight-format-deadline`（清库死线）、`green-light-west`（盘里数据跑出的结果）、`blacked-out-sky`（盘里是被判噪点的西侧）、`mining-rig-cluster`（读盘所在机房）
-- 呈现纪律：**盘里只有最后一段**，不得写成「十五年全量已拷出」；全量在站里，是第 11 章非去不可的理由；不解释盘里数据的宇宙学含义；现场不跑溯流。
+- 呈现纪律：**盘里只有最后一段**，不得写成「十五年全量已拷出」；全量在站里，是第 11 章非去不可的理由；不解释盘里数据的宇宙学含义；现场不跑 Vega。
 - 来源 / 依据：`正文:drafts/vol3-ch09.md`（33–37、75–107）/ `正文:drafts/vol3-ch10.md`（9–23、65–67、115–117）/ `STORY_BIBLE.md#五·第9–11章`

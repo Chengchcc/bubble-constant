@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:16:10.855Z",
+  "updatedAt": "2026-12-03T06:57:46.658Z",
   "baselineChapter": "vol1-ch01",
   "chapters": [
     {
@@ -9,9 +9,9 @@
       "avgPara": 82.2,
       "avgSent": 31.9,
       "stdSent": 19.8,
-      "dialogParaPct": 44.4,
+      "dialogParaPct": 38.9,
       "sensoryPer1k": {
-        "visual": 17.8,
+        "visual": 17.7,
         "auditory": 6.2,
         "tactile": 7.9
       },
@@ -29,10 +29,10 @@
       "avgPara": 79.5,
       "avgSent": 33.6,
       "stdSent": 18.7,
-      "dialogParaPct": 53.7,
+      "dialogParaPct": 50,
       "sensoryPer1k": {
         "visual": 18.3,
-        "auditory": 12.4,
+        "auditory": 12.3,
         "tactile": 15.1
       },
       "westernized": {
@@ -44,16 +44,16 @@
     },
     {
       "chapterId": "vol1-ch03",
-      "chars": 3877,
+      "chars": 3976,
       "paras": 50,
-      "avgPara": 77.5,
-      "avgSent": 35.2,
-      "stdSent": 19.1,
+      "avgPara": 79.5,
+      "avgSent": 35.8,
+      "stdSent": 19.8,
       "dialogParaPct": 44,
       "sensoryPer1k": {
-        "visual": 29.2,
-        "auditory": 6.7,
-        "tactile": 12.4
+        "visual": 29.5,
+        "auditory": 6.6,
+        "tactile": 12.6
       },
       "westernized": {
         "bei": 1,
@@ -64,11 +64,11 @@
     },
     {
       "chapterId": "vol1-ch04",
-      "chars": 3950,
+      "chars": 3965,
       "paras": 50,
-      "avgPara": 79,
-      "avgSent": 35.6,
-      "stdSent": 21,
+      "avgPara": 79.3,
+      "avgSent": 35.7,
+      "stdSent": 21.2,
       "dialogParaPct": 42,
       "sensoryPer1k": {
         "visual": 32,
@@ -104,10 +104,10 @@
     },
     {
       "chapterId": "vol2-ch06",
-      "chars": 4329,
+      "chars": 4383,
       "paras": 56,
-      "avgPara": 77.3,
-      "avgSent": 35.4,
+      "avgPara": 78.3,
+      "avgSent": 35.5,
       "stdSent": 19.6,
       "dialogParaPct": 53.6,
       "sensoryPer1k": {
@@ -204,11 +204,11 @@
     },
     {
       "chapterId": "vol3-ch11",
-      "chars": 5539,
+      "chars": 5547,
       "paras": 73,
-      "avgPara": 75.9,
-      "avgSent": 30.8,
-      "stdSent": 16.5,
+      "avgPara": 76,
+      "avgSent": 30.9,
+      "stdSent": 16.6,
       "dialogParaPct": 52.1,
       "sensoryPer1k": {
         "visual": 27.3,
@@ -224,16 +224,16 @@
     },
     {
       "chapterId": "vol3-ch12",
-      "chars": 4646,
+      "chars": 4656,
       "paras": 68,
-      "avgPara": 68.3,
-      "avgSent": 30.4,
-      "stdSent": 20.2,
+      "avgPara": 68.5,
+      "avgSent": 30.5,
+      "stdSent": 20.3,
       "dialogParaPct": 48.5,
       "sensoryPer1k": {
-        "visual": 47.2,
-        "auditory": 12.1,
-        "tactile": 14.1
+        "visual": 47.1,
+        "auditory": 12,
+        "tactile": 14
       },
       "westernized": {
         "bei": 0,

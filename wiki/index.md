@@ -7,7 +7,7 @@
 
 | 目录 | 内容 | 已建条目 |
 |---|---|---|
-| `characters/` | 人物档案（声线、动机、认知边界、弧光） | [林舟](characters/lin-zhou.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [周野](characters/zhou-ye.md) · [唐棠](characters/tang-tang.md) · [陈景明](characters/chen-jingming.md) · [马丁·林德](characters/martin-lind.md) |
+| `characters/` | 人物档案（声线、动机、认知边界、弧光） | [林舟](characters/lin-zhou.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [周野](characters/zhou-ye.md) · [唐棠](characters/tang-tang.md) · [陈景明](characters/chen-jingming.md) · [马丁·林德](characters/martin-lind.md) · [许明](characters/xu-ming.md) · [老邱](characters/lao-qiu.md) · [老韩](characters/lao-han.md) |
 | `relationships/` | 人物关系（关系网、张力、变化） | （待建） |
 | `world/` | 世界观（设定、规则、术语、常识） | （待建） |
 | `locations/` | 地点（地理、场景、空间锚点） | （待建） |
@@ -20,7 +20,7 @@
 
 ### 第 1 章已埋（8 条，状态随第2–12章推进）
 
-- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch8 零数据活体仍被迫扭回半扭；ch11 苏漫「我们封了三十七具锁死梯度的死标本，只有没拧过的平环能对上」；ch12 溯流本地巡天蒸馏版压深蓝铺满东侧）**
+- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch8 零数据活体仍被迫扭回半扭；ch11 苏漫「我们封了三十七具锁死梯度的死标本，只有没拧过的平环能对上」；ch12 Vega 本地巡天蒸馏版压深蓝铺满东侧）**
 - [`topology-99-99`](threads/topology-99-99.md) 拓扑同构率 99.99% — reinforced（ch4；ch10–ch12 不动，与 99.98/99.95 严格区分）
 - [`buyout-124000`](threads/buyout-124000.md) 十二万四买断津贴 — **reinforced（ch11 油 480＋过路费 127＋油钱氧气一千出头，卡里仍 36,000；ch12 自嘲柴油够半个月房贷）**
 - [`unknown-call-0005`](threads/unknown-call-0005.md) 凌晨 00:05 陌生来电 — resolved（ch2）
@@ -31,7 +31,7 @@
 
 ### 第 2 章新增（6 条）
 
-- [`no-stolen-brain`](threads/no-stolen-brain.md) 澜图没偷人脑 — reinforced（ch3；ch10–ch12 不动）
+- [`no-stolen-brain`](threads/no-stolen-brain.md) 深尺没偷人脑 — reinforced（ch3；ch10–ch12 不动）
 - [`cross-disciplinary-trio`](threads/cross-disciplinary-trio.md) 被退货的跨学科刺头群像 — **reinforced（ch11 三人＋陈景明高原机房首次四人同场；ch12 通宵协作揭盲贴满 28 张 A3 北墙）**
 - [`chirality-lock`](threads/chirality-lock.md) 右旋蛋白死锁 — reinforced（ch7；ch10–ch12 不动）
 - [`west-sky-blackout`](threads/west-sky-blackout.md) 西侧深空被判「坏点」拉黑 — **resolved（ch5 现象层；ch10 情感层；ch11 2012 废片回屏；ch12 十五年坏点图层严丝合缝叠入西侧暗红区）**
