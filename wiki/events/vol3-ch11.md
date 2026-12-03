@@ -79,13 +79,13 @@
 - 新增：`plate-tare-blindspot`、`half-twist-filter`、`eighty-myriad-blind-test`、`chen-fifteen-years`、`zhou-signature`（均 planted ch11；`station-fiber-pull` 并入 `midnight-format-deadline`）
 - 不动：`talent-contract`、`chirality-lock`、`injection-door`、`shen-visit`、`topology-99-99`、`unknown-call-0005`、`water-valve`、`no-stolen-brain`、`camera-72h`、`wild-model`、`rsi-8-wall`、`guardrail-fear`、`no-response-night`、`topology-surgery`（本章不剪环）
 
-## 口径冲突（保留双方，待总编裁决）
+## 口径裁决（总编已裁决；旧文保留并标 superseded）
 
 | 类型 | 对象 | 现状 | 拟改 | 依据 | 状态 |
 |---|---|---|---|---|---|
-| 冲突 | `STORY_BIBLE.md#四·陈景明`「十年前因质疑望远镜归零盲区坐上冷板凳」 | 旧文：**十年** | 与本卷正文统一为**十五年**；保留旧文不抹除 | 正文 `drafts/vol1-ch02.md`、`drafts/vol3-ch09.md`、`drafts/vol3-ch10.md`、`drafts/vol3-ch11.md`（「较了十五年劲」「我也擦了十五年」）；`章节包:vol3-ch11` 口径裁决 | 待确认 |
-| 冲突 | `STORY_BIBLE.md#五·第11章`「困扰他十年的废片」 | 旧文：**十年** | 同上，统一为**十五年** | 同上 | 待确认 |
-| 冲突 | `STORY_BIBLE.md#五·第11章`「连夜乘早班机转越野车」 | 旧文：**早班机** | 正文按公路四小时车程写；建议总编统一表述为公路 | `drafts/vol3-ch10.md` 117–125（七点前上路、四个钟头、夜里封山就绕）；`drafts/vol3-ch11.md` 全章 | 待确认 |
-| 冲突 | `STORY_BIBLE.md#五·第11章`「秒解」「老泪纵横」 | 旧文：秒解、老泪纵横 | 正文不报新百分比，只写线压线、复跑不变；情绪用摘眼镜/擦镜/手按桌沿落地 | `章节包:vol3-ch11` 口径裁决；`style/contract.md#二` | 待确认 |
+| 冲突 | `STORY_BIBLE.md#四·陈景明`「十年前因质疑望远镜归零盲区坐上冷板凳」 | 旧文**已废弃（superseded）**：十年；现行口径：**十五年** | 十五年 | 总编裁决（本轮）+ `STORY_BIBLE.md` 902bd2e 已改齐；正文 `drafts/vol1-ch02.md`、`drafts/vol3-ch09.md`、`drafts/vol3-ch10.md`、`drafts/vol3-ch11.md`（「较了十五年劲」「我也擦了十五年」） | 已确认 |
+| 冲突 | `STORY_BIBLE.md#五·第11章`「困扰他十年的废片」 | 旧文**已废弃（superseded）**：十年；现行口径：**十五年** | 十五年 | 总编裁决（本轮）+ `STORY_BIBLE.md` 902bd2e 已改齐 | 已确认 |
+| 冲突 | `STORY_BIBLE.md#五·第11章`「连夜乘早班机转越野车」 | 旧文**已废弃（superseded）**：早班机；现行口径：**公路夜车** | 01:00 公路出发 → 06:20 台部 → 11:20 到站，全程无航班 | 总编裁决（本轮）+ `STORY_BIBLE.md` 902bd2e 已改齐；`drafts/vol3-ch10.md` 117–125（七点前上路、四个钟头、夜里封山就绕）；`drafts/vol3-ch11.md` 全章 | 已确认 |
+| 冲突 | `STORY_BIBLE.md#五·第11章`「秒解」「老泪纵横」 | 旧文**已废弃（superseded）**：秒解、老泪纵横；现行口径：**克制复跑、只说「再跑一遍」** | 不报新百分比，只写线压线、复跑不变；情绪用摘眼镜/擦镜/手按桌沿落地 | 总编裁决（本轮）+ `STORY_BIBLE.md` 902bd2e 已改齐；`style/contract.md#二` | 已确认 |
 
-> 本页只按正文事实回写；schema 层 `STORY_BIBLE.md` 未改动，冲突双方原文均保留，等总编裁决。
+> 总编已裁决，`STORY_BIBLE.md` 于 902bd2e 改齐（十五年 / 公路夜车 / 克制复跑「再跑一遍」）。旧文按 `AGENTS.md` 第二节标「已废弃（superseded）」保留追溯，不再作为硬事实。
