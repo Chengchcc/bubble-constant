@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:19:45.956Z",
+  "updatedAt": "2026-12-03T06:16:10.855Z",
   "baselineChapter": "vol1-ch01",
   "chapters": [
     {
@@ -124,36 +124,36 @@
     },
     {
       "chapterId": "vol2-ch07",
-      "chars": 4902,
-      "paras": 77,
-      "avgPara": 63.7,
-      "avgSent": 31,
-      "stdSent": 17,
-      "dialogParaPct": 51.9,
+      "chars": 5009,
+      "paras": 78,
+      "avgPara": 64.2,
+      "avgSent": 31.3,
+      "stdSent": 17.5,
+      "dialogParaPct": 51.3,
       "sensoryPer1k": {
-        "visual": 28.3,
-        "auditory": 7,
-        "tactile": 10.5
+        "visual": 28.6,
+        "auditory": 6.8,
+        "tactile": 10.7
       },
       "westernized": {
         "bei": 0,
         "ba": 0,
         "ta": 2,
-        "xiang": 2
+        "xiang": 3
       }
     },
     {
       "chapterId": "vol2-ch08",
-      "chars": 4550,
+      "chars": 5319,
       "paras": 80,
-      "avgPara": 56.9,
-      "avgSent": 28.4,
-      "stdSent": 17.4,
-      "dialogParaPct": 47.5,
+      "avgPara": 66.5,
+      "avgSent": 29.7,
+      "stdSent": 17.1,
+      "dialogParaPct": 38.8,
       "sensoryPer1k": {
-        "visual": 34,
-        "auditory": 16.5,
-        "tactile": 11
+        "visual": 32.1,
+        "auditory": 14,
+        "tactile": 18.5
       },
       "westernized": {
         "bei": 0,
@@ -164,16 +164,16 @@
     },
     {
       "chapterId": "vol3-ch09",
-      "chars": 3894,
+      "chars": 4092,
       "paras": 57,
-      "avgPara": 68.3,
-      "avgSent": 32.9,
-      "stdSent": 20.8,
+      "avgPara": 71.8,
+      "avgSent": 33.7,
+      "stdSent": 21.4,
       "dialogParaPct": 49.1,
       "sensoryPer1k": {
-        "visual": 28.3,
-        "auditory": 9.7,
-        "tactile": 15
+        "visual": 28.5,
+        "auditory": 9.3,
+        "tactile": 14.1
       },
       "westernized": {
         "bei": 0,
@@ -184,16 +184,16 @@
     },
     {
       "chapterId": "vol3-ch10",
-      "chars": 4490,
+      "chars": 4611,
       "paras": 73,
-      "avgPara": 61.5,
-      "avgSent": 31.5,
-      "stdSent": 17.9,
+      "avgPara": 63.2,
+      "avgSent": 32.2,
+      "stdSent": 18.1,
       "dialogParaPct": 53.4,
       "sensoryPer1k": {
-        "visual": 38.7,
-        "auditory": 7.4,
-        "tactile": 11.4
+        "visual": 39.2,
+        "auditory": 7.2,
+        "tactile": 11.7
       },
       "westernized": {
         "bei": 0,
@@ -204,11 +204,11 @@
     },
     {
       "chapterId": "vol3-ch11",
-      "chars": 5530,
+      "chars": 5539,
       "paras": 73,
-      "avgPara": 75.8,
+      "avgPara": 75.9,
       "avgSent": 30.8,
-      "stdSent": 16.4,
+      "stdSent": 16.5,
       "dialogParaPct": 52.1,
       "sensoryPer1k": {
         "visual": 27.3,
@@ -220,6 +220,26 @@
         "ba": 3,
         "ta": 0,
         "xiang": 0
+      }
+    },
+    {
+      "chapterId": "vol3-ch12",
+      "chars": 4646,
+      "paras": 68,
+      "avgPara": 68.3,
+      "avgSent": 30.4,
+      "stdSent": 20.2,
+      "dialogParaPct": 48.5,
+      "sensoryPer1k": {
+        "visual": 47.2,
+        "auditory": 12.1,
+        "tactile": 14.1
+      },
+      "westernized": {
+        "bei": 0,
+        "ba": 0,
+        "ta": 0,
+        "xiang": 1
       }
     }
   ]
