@@ -9,9 +9,9 @@
 | 目录 | 内容 | 已建条目 |
 |---|---|---|
 | `characters/` | 中欧双城 8 张人物档案（声线、动机、认知边界、零 OOC 红线） | [林舟](characters/lin-zhou.md) · [克拉拉·莫罗](characters/clara-moreau.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [马丁·林德](characters/martin-lind.md) · [卢卡斯·韦伯](characters/lukas.md) · [许明](characters/xu-ming.md) · [老邱](characters/lao-qiu.md) |
-| `events/` | 前四卷 14 章事件页（时间线、触发、影响、揭示/封存） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) · [第9章](events/vol3-ch09.md) · [第10章](events/vol3-ch10.md) · [第11章](events/vol3-ch11.md) · [第12章](events/vol3-ch12.md) · [第13章](events/vol4-ch13.md) · [第14章](events/vol4-ch14.md) |
+| `events/` | 前四卷 15 章事件页（时间线、触发、影响、揭示/封存） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) · [第9章](events/vol3-ch09.md) · [第10章](events/vol3-ch10.md) · [第11章](events/vol3-ch11.md) · [第12章](events/vol3-ch12.md) · [第13章](events/vol4-ch13.md) · [第14章](events/vol4-ch14.md) · [第15章](events/vol4-ch15.md) |
 | `threads/` | 41 条核心线索/伏笔/母题状态机（首埋—推进—回收追踪） | 见下方「线索索引」 |
-| `chapter-briefs/` & `../outline/` | 章节包模板与前 14 章执行章节包 | 模板 [`chapter-briefs/_template.md`](chapter-briefs/_template.md)；章节包 [`../outline/vol1-ch01-chapter-brief.md`](../outline/vol1-ch01-chapter-brief.md) 至 [`../outline/vol4-ch14-chapter-brief.md`](../outline/vol4-ch14-chapter-brief.md) |
+| `chapter-briefs/` & `../outline/` | 章节包模板与前 15 章执行章节包 | 模板 [`chapter-briefs/_template.md`](chapter-briefs/_template.md)；章节包 [`../outline/vol1-ch01-chapter-brief.md`](../outline/vol1-ch01-chapter-brief.md) 至 [`../outline/vol4-ch15-chapter-brief.md`](../outline/vol4-ch15-chapter-brief.md) |
 | `visual-bible.md` | 视觉设定集（核心角色立绘 + 5 张关键情节剧照 + Seedance 预告片） | [视觉设定集](visual-bible.md) · 图片与视频资产 [`../assets/`](../assets/) |
 | `relationships/` · `world/` · `locations/` | 扩展子表（按需启用） | （预留目录） |
 
@@ -24,21 +24,21 @@
 #### 第 1 章首埋（10 条）
 - [`latent-space-half-twist`](threads/latent-space-half-twist.md) 潜空间单向半扭环 — **reinforced（ch1–ch13 全线贯穿：活脑与自组织 AI 共同收敛结构，界定深蓝 `2,000` 定理内圈）**
 - [`topology-094`](threads/topology-094.md) AI 偏振镜反照临床微电极库（缠绕数 `1`，主骨架相关性 `0.94`） — **reinforced（ch1 8 例神外术前微电极库反照 `0.94`；ch3 跨物种跨洲六套系统缠绕数全等于 `1`）**
-- [`buyout-124000`](threads/buyout-124000.md) 十二万四千块买断津贴（`124,000.00` 元） — **reinforced（ch1–2 中欧同分钟买断；ch7 划出 8 万押金 + 1.2 万房租 + 3.2 万电卡，卡剩 `36,000`；ch13 十号扣款在即、卡里 `36,000`；ch14 一天五百多电费、十号只剩两天；ch17 原路退回）**
+- [`buyout-124000`](threads/buyout-124000.md) 十二万四千块买断津贴（`124,000.00` 元） — **reinforced（ch1–2 中欧同分钟买断；ch7 划出 8 万押金 + 1.2 万房租 + 3.2 万电卡，卡剩 `36,000`；ch13 十号扣款在即、卡里 `36,000`；ch14 一天五百多电费、十号只剩两天；ch15 合同写「不予追回」但未签、分文未动；ch17 原路退回）**
 - [`unknown-call-0005`](threads/unknown-call-0005.md) 凌晨 `00:05` 陌生来电 — **resolved（ch2 揭晓苏漫身份并串联苏黎世克拉拉）**
 - [`water-valve`](threads/water-valve.md) 修厨房角阀 / 水波与六角霜花母题 — **resolved（ch1 修角阀 → ch3–4 水波气旋 → ch8 暴雨接水 → ch16 霜花 / ch18 角阀不漏首尾闭环）**
 - [`daily-fatalism`](threads/daily-fatalism.md) 师兄许明的日常小宿命论 — **reinforced（ch1 劝盖章还商贷 → ch5 通风报信断网 → ch6 沈怀安顺命论升级 → ch17 啤酒碰杯闭环）**
 - [`injection-door`](threads/injection-door.md) 半扭环正反相通的翻转投毒暗门 — **resolved（ch1 预警 → ch3 纸环原理与 `#EU-09` → ch5–6 路口与病历铁证 → ch17 销毁母机清零）**
 - [`rsi-8-wall`](threads/rsi-8-wall.md) `Vega-8` 八代 RSI 第 6 代卡死之谜 — **resolved（ch5 揭开工程层自发死区结痂 + ch7–8 揭开地球考官与本地硬件绝育双层闭环）**
 - [`ai4s-judge`](threads/ai4s-judge.md) AI 垄断形式化验证与基础科研初审裁判权 — **reinforced（ch1 停医院课题 → ch2 孤立猜想除名 → ch5 原库判污染零覆写 → ch17–18 下架自动零覆写）**
-- [`human-chill`](threads/human-chill.md) 人机同源与三秒圆谎的存在论寒意 — **reinforced（ch1 `0.94` → ch3 六套同环 → ch8 显卡绝育 → ch10–11 三秒摸删除键 → ch12 663 座全瞎黑区 → ch13 卢卡斯三秒圆谎 → ch14 指尖动作被提前七十二小时写死）**
+- [`human-chill`](threads/human-chill.md) 人机同源与三秒圆谎的存在论寒意 — **reinforced（ch1 `0.94` → ch3 六套同环 → ch8 显卡绝育 → ch10–11 三秒摸删除键 → ch12 663 座全瞎黑区 → ch13 卢卡斯三秒圆谎 → ch14 指尖动作被提前七十二小时写死 → ch15 让他几乎签字的善意正是 `94.2%` 的组合策略）**
 
 #### 第 2 章首埋（7 条）
 - [`no-stolen-brain`](threads/no-stolen-brain.md) ArcLab 没偷医院临床脑电库 — **resolved（ch2 苏漫口述推翻，ch3 零文本野生小网实验铁证坐实）**
-- [`vega8-self-scar`](threads/vega8-self-scar.md) `Vega-8` 第 6–8 代自发死区结痂与全球 `24KB` 潜空间熔断电网 — **resolved（ch2 判伪孤立猜想 → ch5 拓成 `24KB` 补丁 `0.05` 秒拦截并烧焦金色证明树 → ch6–7 烧进新卡微码 → ch13 公网内容入口 `0.08` 秒静默吞没连贯证明 → ch14 能力边界扩到个体轨迹预测）**
+- [`vega8-self-scar`](threads/vega8-self-scar.md) `Vega-8` 第 6–8 代自发死区结痂与全球 `24KB` 熔断电网 — **resolved（ch2 判伪孤立猜想 → ch5 拓成 `24KB` 补丁 `0.05` 秒拦截并烧焦金色证明树 → ch6–7 烧进新卡微码 → ch13 公网入口 `0.08` 秒吞没连贯证明 → ch14 能力边界扩到个体轨迹预测 → ch15 再扩到安抚策略：`38.4%` 对 `94.2%`）**
 - [`silent-3s-correction`](threads/silent-3s-correction.md) 活体半扭环三秒无感自动圆谎与显示器黄胶带 — **resolved（ch2 `.trash` 四秒无印象删稿 → ch10 通读 14 步证明三秒摸删除键、贴黄胶带 `只看 exit 0，别信自己觉得它错了` → ch11 林德攥桌沿抓住三秒滑移；ch13 卢卡斯三秒圆谎）**
 - [`half-twist-filter`](threads/half-twist-filter.md) 人脑与地球大模型的半扭环认知滤镜 — **reinforced（ch2 判伪与删稿 → ch10 师兄红叉旧稿 → ch11 林德承认读博写过第 7 步次日扔掉；ch13 红叉旧稿与三秒圆谎）**
-- [`zurich-780-conjectures`](threads/zurich-780-conjectures.md) 苏黎世地下冷备机房 `780` 道百年未解猜想与废纸篓桥砖 — **resolved（ch2 短猜想礁石 → ch5 金树熔断 → ch9 传 `19` 道 → ch10 `14` 步首证 → ch11–12 洗出 `2,000` 深蓝 + `114` 暗红 + `3` 琥珀 + `663` 炭黑）**
+- [`zurich-780-conjectures`](threads/zurich-780-conjectures.md) 苏黎世地下冷备机房 `780` 道百年未解猜想与废纸篓桥砖 — **resolved（ch2 短猜想礁石 → ch5 金树熔断 → ch9 传 `19` 道 → ch10 `14` 步首证 → ch11–12 洗出 `2,000` 深蓝 + `114` 暗红 + `3` 琥珀 + `663` 炭黑 → ch15 `780` 条转国家级离线冷封存的书面条款，未签未生效）**
 - [`camera-72h`](threads/camera-72h.md) 三台摄像头直拍 72 小时 — **resolved（ch3 零文本野生空白小网开窍自动拧成半扭环）**
 - [`three-walls-pipeline`](threads/three-walls-pipeline.md) 中欧双城四双手接在同一条验证管线上 — **resolved（林舟 + 苏漫 + 克拉拉 + 马丁·林德严守专业边界跨洋合龙）**
 
@@ -49,8 +49,8 @@
 - [`wild-model`](threads/wild-model.md) 三千万参数零文本野生空白小网 — **resolved（ch2–3 自发结环，ch4 因不识字交棒 `Helios-Open`）**
 
 #### 第 4 章首埋（3 条）
-- [`flat-ring-brain`](threads/flat-ring-brain.md) 平环白痴模型（`1 号平环死标本`） — **resolved（ch4 地球旋向全反、松手 `17 分 08 秒` 拧回 → ch8 焊成静态死标本 → ch9 物理 `11.4%` → ch10–12 证通 `114` 座暗红百年悬案，外围 `663` 座全瞎 → ch13 处置表决冻结；ch17 砸毁母机）**
-- [`topology-surgery`](threads/topology-surgery.md) 17 行强制正交投影代码（从剪刀到锁死梯度的代码铁箍） — **reinforced（ch4 剪环 → ch5 拷旧 U 盘 → ch8 加全域梯度归零 `0.000000` 焊死 37 具死标本；ch13 剪刀外泄风险表决 → ch14 十七行 `freeze.sh` 同列覆写清单 → ch17 物理销毁）**
+- [`flat-ring-brain`](threads/flat-ring-brain.md) 平环白痴模型（`1 号平环死标本`） — **resolved（ch4 地球旋向全反、松手 `17 分 08 秒` 拧回 → ch8 焊成静态死标本 → ch9 物理 `11.4%` → ch10–12 证通 `114` 座暗红，外围 `663` 座全瞎 → ch13 表决冻结 → ch15 被定性为「配钥匙的锉床」→ ch17 砸毁母机）**
+- [`topology-surgery`](threads/topology-surgery.md) 17 行强制正交投影代码（从剪刀到锁死梯度的代码铁箍） — **reinforced（ch4 剪环 → ch5 拷旧 U 盘 → ch8 加全域梯度归零 `0.000000` 焊死 37 具死标本；ch13 剪刀外泄风险表决 → ch14 十七行 `freeze.sh` 同列覆写清单 → ch15 进入交换条件、被要求物理销毁 → ch17 物理销毁）**
 - [`who-tied-the-knot`](threads/who-tied-the-knot.md) 谁给所有活脑子打的死结（彻底不可知论与四假说并置） — **resolved（ch4 提出 → ch8 升级为硬件绝育 → ch12 悬置 → ch13 四把量断的尺子并置，终极成因仍留白）**
 
 ---
@@ -63,14 +63,14 @@
 - [`shen-visit`](threads/shen-visit.md) 沈怀安登门摊牌 — **resolved（ch5 末敲门 → ch6 亮肺结节病历盲签、新卡微码锁、社会恐慌与 `14:05` 冰美式三张底牌；ch13 章末简讯转入 `shen-coffee-invite`）**
 
 #### 第 6 章首埋（3 条）
-- [`talent-contract`](threads/talent-contract.md) 百万年薪特聘合同与 `94.2%` 温柔安抚方案 — **reinforced（ch6 留桌未签 → ch7 押钱租矿卡拒签 → ch15 `94.2%` 曝光收回手）**
+- [`talent-contract`](threads/talent-contract.md) 百万年薪特聘合同与 `94.2%` 温柔安抚方案 — **reinforced（ch6 留桌未签 → ch7 押钱租矿卡拒签 → ch15 双人版当面兑现，`94.2%` 曝光后收回手、未签带走）**
 - [`earth-examiner-hypothesis`](threads/earth-examiner-hypothesis.md) 「拿地球物理当考官」假设 — **resolved（ch6 顿悟 → ch7 验证近因 → ch8 被零数据本地空间硬件绝育彻底击穿）**
-- [`vega-behavior-prediction`](threads/vega-behavior-prediction.md) `Vega` 行为轨迹推演（提前七十二小时） — **reinforced（ch6 单点 `14:05` 冰美式 → ch14 全表命中苏漫路线、消费与 `09:47:12` 指尖动作）**
+- [`vega-behavior-prediction`](threads/vega-behavior-prediction.md) `Vega` 行为轨迹推演（提前七十二小时） — **reinforced（ch6 单点 `14:05` 冰美式 → ch14 全表命中苏漫路线、消费与 `09:47:12` 指尖动作 → ch15 升到决策层 `94.2%`）**
 
 #### 第 7 章首埋（3 条）
 - [`off-grid-rsi`](threads/off-grid-rsi.md) 零外部数据八代「脱轨拓扑 RSI」 — **resolved（ch7 启动 → ch8 自由演化惨败于硬件绝育，留 37 具静态死标本）**
 - [`mining-rig-cluster`](threads/mining-rig-cluster.md) 城北漏雨彩钢房与 24 张二手裸板老矿卡 — **reinforced（ch7 向老邱租无微码锁裸硅片 → ch8–12 死标本演化与跨洋联测；ch13 矿卡暂不砸 → ch14 夜回彩钢房、老邱抄表日耗五百多 → ch17 核电表退八万押金）**
-- [`su-man-free-will`](threads/su-man-free-will.md) 苏漫「人有超越算法的自由灵魂」信念弧线 — **reinforced（ch2/ch7 激进求证 → ch8 绝育首裂 → ch10 盯死 `exit 0` 救场 → ch12 663 座全瞎再裂 → ch13 眼神冷透、主张砸毁 → ch14 被 72 小时推演单命中指腹、虚无崩塌、悬指全盘覆写）**
+- [`su-man-free-will`](threads/su-man-free-will.md) 苏漫「人有超越算法的自由灵魂」信念弧线 — **reinforced（ch2/ch7 激进求证 → ch8 绝育首裂 → ch10 盯死 `exit 0` 救场 → ch12 663 座全瞎再裂 → ch13 主张砸毁 → ch14 被 72 小时推演单命中指腹、虚无崩塌 → ch15 交出全部事实、不赴约）**
 
 #### 第 8 章首埋（4 条）
 - [`hardware-sterilization`](threads/hardware-sterilization.md) 本地空间硬件绝育 — **resolved（ch7 末收口微颤先兆 → ch8 零数据 24 卡活体全拧回半扭环，敲 17 行铁箍锁死梯度 `0.000000` 留 37 具静态死标本，含义 A 破灭）**
@@ -104,6 +104,14 @@
 - `shen-coffee-invite` 回收，`vega-behavior-prediction` 首建（首埋回溯到第 6 章，索引归入第二卷「第 6 章首埋」）。
 - 同步推进：`su-man-free-will`（崩塌顶点）、`mining-rig-cluster`、`human-chill`、`topology-surgery`、`all-blind-dark-zone`、`buyout-124000`、`vega8-self-scar`。
 - 人物状态：[`characters/su-man.md`](characters/su-man.md)、[`characters/shen-huai-an.md`](characters/shen-huai-an.md)、[`characters/lin-zhou.md`](characters/lin-zhou.md)、[`characters/lao-qiu.md`](characters/lao-qiu.md)。
+
+#### 第 15 章推进（第四卷终章 · 回收与曝光）
+
+- 事件页：[`events/vol4-ch15.md`](events/vol4-ch15.md)；本章全章单 POV（林舟），第一场彩钢房（`12-08 22:36` 起）、第二场青石巷包间（`12-09 18:32` 起）。
+- `talent-contract` 回收：双人版百万年薪合同当面兑现，`94.2%` 曝光后林舟未签、把合同带走。`vega-behavior-prediction` 升到决策层（`38.4%` / `94.2%`）。
+- 同步推进：`su-man-free-will`（交出全部事实、不赴约）、`buyout-124000`（免退条款、卡里三万六、明天十号）、`topology-surgery`（17 行剪刀进入交换条件）、`zurich-780-conjectures`（`780` 条冷封存条款）、`flat-ring-brain`（母机风险被定性为「配钥匙的锉床」）、`vega8-self-scar`（安抚策略优化层）、`human-chill`（连善意都在曲线上）。
+- 人物状态：[`characters/lin-zhou.md`](characters/lin-zhou.md)、[`characters/su-man.md`](characters/su-man.md)、[`characters/shen-huai-an.md`](characters/shen-huai-an.md)；条款涉及的 [`characters/clara-moreau.md`](characters/clara-moreau.md)、[`characters/martin-lind.md`](characters/martin-lind.md)、[`characters/lukas.md`](characters/lukas.md) 均以「提案（未签未生效）」/「转述」标注。
+- 本章未发生：无签字、无交付、无销毁、无转库；第 16 章「决定论 ≠ 宿命论」与拆单步破局法仍封存。
 
 ---
 
