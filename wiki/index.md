@@ -31,7 +31,7 @@
 
 ### 第 2 章新增（6 条）
 
-- [`no-stolen-brain`](threads/no-stolen-brain.md) 深尺没偷人脑 — reinforced（ch3；ch10–ch12 不动）
+- [`no-stolen-brain`](threads/no-stolen-brain.md) ArcLab 没偷人脑 — reinforced（ch3；ch10–ch12 不动）
 - [`cross-disciplinary-trio`](threads/cross-disciplinary-trio.md) 被退货的跨学科刺头群像 — **reinforced（ch11 三人＋陈景明高原机房首次四人同场；ch12 通宵协作揭盲贴满 28 张 A3 北墙）**
 - [`chirality-lock`](threads/chirality-lock.md) 右旋蛋白死锁 — reinforced（ch7；ch10–ch12 不动）
 - [`west-sky-blackout`](threads/west-sky-blackout.md) 西侧深空被判「坏点」拉黑 — **resolved（ch5 现象层；ch10 情感层；ch11 2012 废片回屏；ch12 十五年坏点图层严丝合缝叠入西侧暗红区）**
