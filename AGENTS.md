@@ -11,6 +11,7 @@
 | **schema 层** | `AGENTS.md`、`SCHEMA.md`、`sources/decisions/`、`sources/snapshots/` | **总编独占** | 规则、模板、权威决策与快照，只有总编能落笔。 |
 | **wiki 层** | `wiki/` 全量（index、characters、relationships、world、locations、events、threads、chapter-briefs） | **设定 Agent 独占** | 设定集只由设定管理员维护；其他角色只读。 |
 | **正文层** | `drafts/` | **作者独占** | 正文草稿只有作者能写；其他人只读，改稿意见走审稿报告。 |
+| **分镜层** | `storyboards/` | **Lens（分镜）独占** | 位于「章节包 → 分镜头 → 正文 → 巡检」上游，落盘三行分镜脚本供作者转译与美术设定出片；其余人只读。 |
 | **校验层** | `reports/` | **只读输出** | 审稿/校验角色可向 `reports/` 追加巡检报告；其余人一律只读。报告只提问题，不直接改设定或正文。 |
 
 **越界纪律**：
@@ -58,6 +59,7 @@
 - `sources/decisions/` —— 总编拍板的决策记录。
 - `sources/snapshots/` —— `STORY_BIBLE.md` 等权威文件的版本快照（只读归档，不改写旧快照）。
 - `drafts/` —— 作者正文草稿。
+- `storyboards/` —— Lens 分镜头脚本（前驱节拍镜与改编分镜）。
 - `wiki/` —— 设定集：`index.md` 导航；`characters/`、`relationships/`、`world/`、`locations/`、`events/`、`threads/`、`chapter-briefs/` 各目录。
 - `reports/` —— 巡检报告（只读输出）。
 
