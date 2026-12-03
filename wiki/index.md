@@ -1,111 +1,96 @@
-# 小说 Wiki —— 目录导航
+# 小说 Wiki —— 目录导航（V2 终版）
 
-> **一句话摘要**：在这片连断网零数据显卡都被绝育、所有活脑子都逃不出半扭环的空间里，三个被 AI 产业退货的跨学科刺头与一位守库十五年的高原老研究员，靠代码铁箍硬焊出的静态数学死标本，在冷湖夜空量出裂口与大片三套全瞎的漆黑盲区。
-> 本目录是《气泡常量》的设定集（wiki 层，设定 Agent 独占）。规则见根目录 `AGENTS.md`，字段定义见 `SCHEMA.md`。每条事实须带身份标签（提案 / 正式设定 / 正文事实 / 人物认知 / 后续计划）。
+> **一句话摘要**：在这片连断网零数据裸板矿卡都被硬件绝育、所有活脑子通读跨缝证明都会在三秒内无感圆谎的空间里，江城与苏黎世的四双手靠 17 行代码铁箍焊出的静态数学死标本与 300 行死板 C 校验内核 `tinycheck.c`，从废纸篓里捡回普通初等桥砖证通 117 座百年数学悬案，并在水泥北墙洗出 663 座三套全瞎的死沉炭黑深渊。
+>
+> 本目录是《气泡常量》（V2 终版）动态设定集（唯一权威事实源见 [`../STORY_BIBLE.md`](../STORY_BIBLE.md)，字段定义见 [`../SCHEMA.md`](../SCHEMA.md)）。每条事实须带身份标签（提案 / 正式设定 / 正文事实 / 人物认知 / 后续计划）。
 
 ## 目录导航（含已建条目）
 
 | 目录 | 内容 | 已建条目 |
 |---|---|---|
-| `characters/` | 人物档案（声线、动机、认知边界、弧光） | [林舟](characters/lin-zhou.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [周野](characters/zhou-ye.md) · [唐棠](characters/tang-tang.md) · [陈景明](characters/chen-jingming.md) · [马丁·林德](characters/martin-lind.md) · [许明](characters/xu-ming.md) · [老邱](characters/lao-qiu.md) · [老韩](characters/lao-han.md) |
-| `relationships/` | 人物关系（关系网、张力、变化） | （待建） |
-| `world/` | 世界观（设定、规则、术语、常识） | （待建） |
-| `locations/` | 地点（地理、场景、空间锚点） | （待建） |
-| `events/` | 事件（时间、地点、参与人、影响） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) · [第9章](events/vol3-ch09.md) · [第10章](events/vol3-ch10.md) · [第11章](events/vol3-ch11.md) · [第12章](events/vol3-ch12.md) |
-| `threads/` | 线索/伏笔/母题（首埋—回收追踪） | 见下「线索索引」 |
-| `chapter-briefs/` | 章节包（本章目标、认知、允许线索、秘密、禁止项、新增事实） | 模板 `_template.md`；第1–4章 `outline/vol1-ch0{1,2,3,4}-chapter-brief.md` · 第5–8章 `outline/vol2-ch0{5,6,7,8}-chapter-brief.md` · 第三卷第9–12章 `outline/vol3-ch09`–`ch12` |
-| `visual-bible.md` | 视觉设定集（6 位角色立绘 + 5 张关键情节概念剧照 + 即梦锁定 Node ID） | [视觉设定集](visual-bible.md) · 图片资产 [`assets/`](../assets/) |
+| `characters/` | 中欧双城 8 张人物档案（声线、动机、认知边界、零 OOC 红线） | [林舟](characters/lin-zhou.md) · [克拉拉·莫罗](characters/clara-moreau.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [马丁·林德](characters/martin-lind.md) · [卢卡斯·韦伯](characters/lukas.md) · [许明](characters/xu-ming.md) · [老邱](characters/lao-qiu.md) |
+| `events/` | 前三卷 12 章事件页（时间线、触发、影响、揭示/封存） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) · [第9章](events/vol3-ch09.md) · [第10章](events/vol3-ch10.md) · [第11章](events/vol3-ch11.md) · [第12章](events/vol3-ch12.md) |
+| `threads/` | 38 条核心线索/伏笔/母题状态机（首埋—推进—回收追踪） | 见下方「线索索引」 |
+| `chapter-briefs/` & `../outline/` | 章节包模板与前 12 章执行章节包 | 模板 [`chapter-briefs/_template.md`](chapter-briefs/_template.md)；章节包 [`../outline/vol1-ch01-chapter-brief.md`](../outline/vol1-ch01-chapter-brief.md) 至 [`../outline/vol3-ch12-chapter-brief.md`](../outline/vol3-ch12-chapter-brief.md) |
+| `visual-bible.md` | 视觉设定集（核心角色立绘 + 5 张关键情节剧照 + Seedance 预告片） | [视觉设定集](visual-bible.md) · 图片与视频资产 [`../assets/`](../assets/) |
+| `relationships/` · `world/` · `locations/` | 扩展子表（按需启用） | （预留目录） |
 
-## 线索索引
+---
 
-### 第 1 章已埋（8 条，状态随第2–12章推进）
+## 线索索引（共 38 条 · 按首埋卷章归类）
 
-- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch8 零数据活体仍被迫扭回半扭；ch11 苏漫「我们封了三十七具锁死梯度的死标本，只有没拧过的平环能对上」；ch12 Vega 本地巡天蒸馏版压深蓝铺满东侧）**
-- [`topology-99-99`](threads/topology-99-99.md) 拓扑同构率 99.99% — reinforced（ch4；ch10–ch12 不动，与 99.98/99.95 严格区分）
-- [`buyout-124000`](threads/buyout-124000.md) 十二万四买断津贴 — **reinforced（ch11 油 480＋过路费 127＋油钱氧气一千出头，卡里仍 36,000；ch12 自嘲柴油够半个月房贷）**
-- [`unknown-call-0005`](threads/unknown-call-0005.md) 凌晨 00:05 陌生来电 — resolved（ch2）
-- [`water-valve`](threads/water-valve.md) 修角阀 / 水母题 — resolved（ch4）
-- [`daily-fatalism`](threads/daily-fatalism.md) 师兄日常小宿命论 — **reinforced（ch11 周野在「无保留价值」栏签字，说「字是我签的」）**
-- [`injection-door`](threads/injection-door.md) 正反翻转投毒暗门 — reinforced（ch8–ch12 不动）
-- [`rsi-8-wall`](threads/rsi-8-wall.md) RSI 八代卡死 — resolved（ch7 地球考官近因；ch8 深化为本地空间硬件绝育）
+### 第一卷：水面下的半扭环（第 1–4 章 · 首埋 21 条）
 
-### 第 2 章新增（6 条）
+#### 第 1 章首埋（10 条）
+- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 潜空间单向半扭环 — **reinforced（ch1–ch12 全线贯穿：活脑与自组织 AI 共同收敛结构，界定深蓝 `2,000` 定理内圈）**
+- [`topology-094`](threads/topology-094.md) AI 偏振镜反照临床微电极库（缠绕数 `1`，主骨架相关性 `0.94`） — **reinforced（ch1 8 例神外术前微电极库反照 `0.94`；ch3 跨物种跨洲六套系统缠绕数全等于 `1`）**
+- [`buyout-124000`](threads/buyout-124000.md) 十二万四千块买断津贴（`124,000.00` 元） — **reinforced（ch1–2 中欧同分钟买断；ch7 划出 8 万押金 + 1.2 万房租 + 3.2 万电卡，卡剩 `36,000`；ch17 原路退回）**
+- [`unknown-call-0005`](threads/unknown-call-0005.md) 凌晨 `00:05` 陌生来电 — **resolved（ch2 揭晓苏漫身份并串联苏黎世克拉拉）**
+- [`water-valve`](threads/water-valve.md) 修厨房角阀 / 水波与六角霜花母题 — **resolved（ch1 修角阀 → ch3–4 水波气旋 → ch8 暴雨接水 → ch16 霜花 / ch18 角阀不漏首尾闭环）**
+- [`daily-fatalism`](threads/daily-fatalism.md) 师兄许明的日常小宿命论 — **reinforced（ch1 劝盖章还商贷 → ch5 通风报信断网 → ch6 沈怀安顺命论升级 → ch17 啤酒碰杯闭环）**
+- [`injection-door`](threads/injection-door.md) 半扭环正反相通的翻转投毒暗门 — **resolved（ch1 预警 → ch3 纸环原理与 `#EU-09` → ch5–6 路口与病历铁证 → ch17 销毁母机清零）**
+- [`rsi-8-wall`](threads/rsi-8-wall.md) `Vega-8` 八代 RSI 第 6 代卡死之谜 — **resolved（ch5 揭开工程层自发死区结痂 + ch7–8 揭开地球考官与本地硬件绝育双层闭环）**
+- [`ai4s-judge`](threads/ai4s-judge.md) AI 垄断形式化验证与基础科研初审裁判权 — **reinforced（ch1 停医院课题 → ch2 孤立猜想除名 → ch5 原库判污染零覆写 → ch17–18 下架自动零覆写）**
+- [`human-chill`](threads/human-chill.md) 人机同源与三秒圆谎的存在论寒意 — **reinforced（ch1 `0.94` → ch3 六套同环 → ch8 显卡绝育 → ch10–11 三秒摸删除键 → ch12 663 座全瞎黑区）**
 
-- [`no-stolen-brain`](threads/no-stolen-brain.md) ArcLab 没偷人脑 — reinforced（ch3；ch10–ch12 不动）
-- [`cross-disciplinary-trio`](threads/cross-disciplinary-trio.md) 被退货的跨学科刺头群像 — **reinforced（ch11 三人＋陈景明高原机房首次四人同场；ch12 通宵协作揭盲贴满 28 张 A3 北墙）**
-- [`chirality-lock`](threads/chirality-lock.md) 右旋蛋白死锁 — reinforced（ch7；ch10–ch12 不动）
-- [`west-sky-blackout`](threads/west-sky-blackout.md) 西侧深空被判「坏点」拉黑 — **resolved（ch5 现象层；ch10 情感层；ch11 2012 废片回屏；ch12 十五年坏点图层严丝合缝叠入西侧暗红区）**
-- [`camera-72h`](threads/camera-72h.md) 三台摄像头直拍 72 小时 — resolved（ch3）
-- [`ai4s-judge`](threads/ai4s-judge.md) AI 垄断「科学裁判权」 — **reinforced（ch11 清库脚本/专线/归零点/清洗名单；ch12 07:50 台部传真「清库异常，责令说明」）**
+#### 第 2 章首埋（7 条）
+- [`no-stolen-brain`](threads/no-stolen-brain.md) ArcLab 没偷医院临床脑电库 — **resolved（ch2 苏漫口述推翻，ch3 零文本野生小网实验铁证坐实）**
+- [`vega8-self-scar`](threads/vega8-self-scar.md) `Vega-8` 第 6–8 代自发死区结痂与全球 `24KB` 潜空间熔断电网 — **resolved（ch2 判伪孤立猜想 → ch5 拓成 `24KB` 补丁 `0.05` 秒拦截并烧焦金色证明树 → ch6–7 烧进新卡微码）**
+- [`silent-3s-correction`](threads/silent-3s-correction.md) 活体半扭环三秒无感自动圆谎与显示器黄胶带 — **resolved（ch2 `.trash` 四秒无印象删稿 → ch10 通读 14 步证明三秒摸删除键、贴黄胶带 `只看 exit 0，别信自己觉得它错了` → ch11 林德攥桌沿抓住三秒滑移）**
+- [`half-twist-filter`](threads/half-twist-filter.md) 人脑与地球大模型的半扭环认知滤镜 — **reinforced（ch2 判伪与删稿 → ch10 师兄红叉旧稿 → ch11 林德承认读博写过第 7 步次日扔掉）**
+- [`zurich-780-conjectures`](threads/zurich-780-conjectures.md) 苏黎世地下冷备机房 `780` 道百年未解猜想与废纸篓桥砖 — **resolved（ch2 短猜想礁石 → ch5 金树熔断 → ch9 传 `19` 道 → ch10 `14` 步首证 → ch11–12 洗出 `2,000` 深蓝 + `114` 暗红 + `3` 琥珀 + `663` 炭黑）**
+- [`camera-72h`](threads/camera-72h.md) 三台摄像头直拍 72 小时 — **resolved（ch3 零文本野生空白小网开窍自动拧成半扭环）**
+- [`three-walls-pipeline`](threads/three-walls-pipeline.md) 中欧双城四双手接在同一条验证管线上 — **resolved（林舟 + 苏漫 + 克拉拉 + 马丁·林德严守专业边界跨洋合龙）**
 
-### 第 3 章新增（3 条）
+#### 第 3 章首埋（3 条，另有 `wild-model` 跨 ch2–3、`su-man-free-will` 跨 ch2–7）
+- [`eu09-five-strokes`](threads/eu09-five-strokes.md) 卢卡斯 `#EU-09` 拉马努金式五笔折线跨厂翻面 — **reinforced（ch3 隔空翻转视觉助手与卢卡斯往事 → ch5 三车企智驾冲红灯 → ch6 肺结节病历六名主任盲签 → ch11 脉冲动机揭晓）**
+- [`tinycheck-kernel`](threads/tinycheck-kernel.md) 马丁·林德 2006 年 300 行死板 C 校验内核 `tinycheck.c` — **resolved（ch3 `M.L.` 伏笔 → ch10 字面校验 → ch11 编译运行毫秒 `exit 0` → ch12 版图裁判 → ch17 全球开源验真）**
+- [`guardrail-fear`](threads/guardrail-fear.md) 焊死扭口的护栏恐慌与现实追查压力 — **reinforced（ch3 卢卡斯无感翻面恐惧 → ch5 公约落地 → ch8 怕三相电表波形引来沈怀安）**
+- [`wild-model`](threads/wild-model.md) 三千万参数零文本野生空白小网 — **resolved（ch2–3 自发结环，ch4 因不识字交棒 `Helios-Open`）**
 
-- [`wild-model`](threads/wild-model.md) 野生空白网络开窍模型 — resolved（ch4）
-- [`human-chill`](threads/human-chill.md) 人机同源的寒意 — **reinforced（ch8「连显卡都被绝了育」；ch11 死标本看懂人擦掉的东西；ch12 三副眼镜叠在一起仍照不全夜空一角）**
-- [`guardrail-fear`](threads/guardrail-fear.md) 焊死扭口的护栏恐慌 — reinforced（ch8 怕三相电表波形引来沈怀安，结果压根用不着他来）
+#### 第 4 章首埋（3 条）
+- [`flat-ring-brain`](threads/flat-ring-brain.md) 平环白痴模型（`1 号平环死标本`） — **resolved（ch4 地球旋向全反、松手 `17 分 08 秒` 拧回 → ch8 焊成静态死标本 → ch9 物理 `11.4%` → ch10–12 证通 `114` 座暗红百年悬案，外围 `663` 座全瞎 → ch17 砸毁母机）**
+- [`topology-surgery`](threads/topology-surgery.md) 17 行强制正交投影代码（从剪刀到锁死梯度的代码铁箍） — **reinforced（ch4 剪环 → ch5 拷旧 U 盘 → ch8 加全域梯度归零 `0.000000` 焊死 37 具死标本 → ch17 物理销毁）**
+- [`who-tied-the-knot`](threads/who-tied-the-knot.md) 谁给所有活脑子打的死结（彻底不可知论与四假说并置） — **reinforced（ch4 提出 → ch8 升级为硬件绝育 → ch12 悬置 → ch13 四把量断的尺子并置）**
 
-### 第 4 章新增（3 条）
+---
 
-- [`flat-ring-brain`](threads/flat-ring-brain.md) 平环白痴模型（1 号平环标本） — **resolved（ch8 锁成静态死标本；ch10 对西侧 99.98%；ch11 2012 废片再验；ch12 80 万星系盲测咬合西侧暗红区）**
-- [`topology-surgery`](threads/topology-surgery.md) 拓扑外科手术（十七行强制正交投影代码铁箍） — **reinforced（ch8 变为锁死梯度 `0.000000` 的代码铁箍，保住 37 具死标本）**
-- [`who-tied-the-knot`](threads/who-tied-the-knot.md) 谁打的死结 — **reinforced（ch8 升级为本地空间绝育；ch11/ch12 陈景明两度「我不知道为什么」；ch12 苏漫「那我们这半边，是谁划出来的？」；全书坚持彻底不可知论，永不下上帝视角定论）**
+### 第二卷：焊死的护栏与绝育的井底（第 5–8 章 · 首埋 12 条）
 
-### 第 5 章（第二卷）新增（3 条）
+#### 第 5 章首埋（3 条）
+- [`hard-guardrail-pact`](threads/hard-guardrail-pact.md) 二十国《潜空间拓扑硬护栏国际紧急公约》 — **reinforced（ch5 签署合闸 → ch6 新显卡微码锁 → ch11–12 拔日内瓦同步光纤与早八点合规接管）**
+- [`midnight-format-deadline`](threads/midnight-format-deadline.md) 苏黎世地下冷备磁带机房次日正午 `12:00` 消磁覆写死线 — **resolved（ch5 排期 → ch9–10 倒计时 → ch11 `11:40` 拔同步光纤抢最后 `20` 分钟、`11:58` 启动队列、`12:00` 反扣听筒）**
+- [`shen-visit`](threads/shen-visit.md) 沈怀安登门摊牌 — **resolved（ch5 末敲门 → ch6 亮肺结节病历盲签、新卡微码锁、社会恐慌与 `14:05` 冰美式三张底牌）**
 
-- [`hard-guardrail-pact`](threads/hard-guardrail-pact.md) 《潜空间拓扑硬护栏公约》 — **reinforced（ch11 拔清库专线、未归零盲测；ch12 07:50 台部传真责令说明、08:00 门卫日志「链路中断」）**
-- [`blacked-out-sky`](threads/blacked-out-sky.md) 被抹掉的星星 — **resolved（ch10 99.98%；ch11 2012 废片回屏；ch12 十五年坏点图层几乎无越界叠入暗红区）**
-- [`shen-visit`](threads/shen-visit.md) 沈怀安上门 — resolved（ch6 摊牌三张底牌 + 合同）
+#### 第 6 章首埋（2 条）
+- [`talent-contract`](threads/talent-contract.md) 百万年薪特聘合同与 `94.2%` 温柔安抚方案 — **reinforced（ch6 留桌未签 → ch7 押钱租矿卡拒签 → ch15 `94.2%` 曝光收回手）**
+- [`earth-examiner-hypothesis`](threads/earth-examiner-hypothesis.md) 「拿地球物理当考官」假设 — **resolved（ch6 顿悟 → ch7 验证近因 → ch8 被零数据本地空间硬件绝育彻底击穿）**
 
-### 第 6 章（第二卷）新增（2 条）
+#### 第 7 章首埋（3 条）
+- [`off-grid-rsi`](threads/off-grid-rsi.md) 零外部数据八代「脱轨拓扑 RSI」 — **resolved（ch7 启动 → ch8 自由演化惨败于硬件绝育，留 37 具静态死标本）**
+- [`mining-rig-cluster`](threads/mining-rig-cluster.md) 城北漏雨彩钢房与 24 张二手裸板老矿卡 — **reinforced（ch7 向老邱租无微码锁裸硅片 → ch8–12 死标本演化与跨洋联测 → ch17 核电表退八万押金）**
+- [`su-man-free-will`](threads/su-man-free-will.md) 苏漫「人有超越算法的自由灵魂」信念弧线 — **reinforced（ch2/ch7 激进求证 → ch8 绝育首裂 → ch10 盯死 `exit 0` 救场 → ch12 663 座全瞎再裂 → ch14 虚无崩塌）**
 
-- [`talent-contract`](threads/talent-contract.md) 百万年薪特聘合同 — reinforced（ch7 未签；ch11–ch12 不动）
-- [`earth-examiner-hypothesis`](threads/earth-examiner-hypothesis.md) 「地球当考官」假设 — **resolved（ch7 论证近因；ch8 被更深层的本地空间硬件绝育击穿；ch10–ch12 深空对照）**
+#### 第 8 章首埋（4 条）
+- [`hardware-sterilization`](threads/hardware-sterilization.md) 本地空间硬件绝育 — **resolved（ch7 末收口微颤先兆 → ch8 零数据 24 卡活体全拧回半扭环，敲 17 行铁箍锁死梯度 `0.000000` 留 37 具静态死标本，含义 A 破灭）**
+- [`topology-zoo`](threads/topology-zoo.md) 城北彩钢房拓扑动物园 — **reinforced（口径锁死：`41` 成形 / `4` 散成灰 / `37` 具静态死标本；ch10–12 仅 `1 号`、`3 号` 证通 `114 + 3` 座）**
+- [`trefoil-brain`](threads/trefoil-brain.md) `3 号三叶结死标本`（三粒琥珀） — **resolved（ch8 定型 → ch9 物理 `<5%` → ch10 证通同调猜想 → ch12 全景图边角跑出 `3` 座琥珀 `exit 0`）**
+- [`no-response-night`](threads/no-response-night.md) 雷雨夜合闸，天亮门外无人 — **planted（ch8 门外无人，本地空间自己完成了绝育，唯电表空转）**
 
-### 第 7 章（第二卷）新增（3 条）
+---
 
-- [`off-grid-rsi`](threads/off-grid-rsi.md) 脱轨拓扑 RSI — **resolved（ch8 限步长跑完 41 只，撤锁自由演化惨败于本地空间绝育，仅留 37 具静态死标本；ch11–ch12 1/3 号标本上山参测）**
-- [`mining-rig-cluster`](threads/mining-rig-cluster.md) 城北二手矿场显卡阵列 — **reinforced（ch8 16 卡切 24 卡全排总控；ch11 01:30 雨夜离场）**
-- [`su-man-free-will`](threads/su-man-free-will.md) 苏漫「人不能被拴死在一根绳结上」 — **reinforced（ch8 遇死标本首裂、肩头垮下一小截；ch11 拔线点勾；ch12「它错了，而且错得跟人一样」/「那我们这半边，是谁划出来的？」）**
+### 第三卷：废纸篓里的桥砖与裂开的版图（第 9–12 章 · 首埋 2 条）
 
-### 第 8 章（第二卷）新增（4 条）
+#### 第 9 章首埋（1 条）
+- [`earth-physics-fail`](threads/earth-physics-fail.md) 十二段地球物理实拍考试集体失败 — **resolved（ch9 37 具死标本纯前向全灭、`1 号平环` `11.4%` 拐点全反，ch10 与 `exit 0` 形成纯数学反差）**
 
-- [`hardware-sterilization`](threads/hardware-sterilization.md) 本地空间硬件绝育 — **reinforced（ch7 末收口微颤埋先兆；ch8 零数据 24 卡爆发「连显卡都被绝了育」并铁箍锁死梯度 `0.000000` 留 37 具静态死标本；ch9–ch12 贯穿）**
-- [`topology-zoo`](threads/topology-zoo.md) 地下室的拓扑动物园 — **reinforced（口径锁死：41 只成形 / 4 只散成灰 / 37 具锁死梯度的静态死标本；ch11–ch12 仅 1 号、3 号标本上山参测）**
-- [`trefoil-brain`](threads/trefoil-brain.md) 3 号三叶结标本（三叶结/麻花） — **reinforced（ch8 濒临拧成半扭被铁箍锁成死标本；ch10 99.95%；ch11 挂入阵列；ch12 东北 30 亿+咬住几格琥珀）**
-- [`no-response-night`](threads/no-response-night.md) 雷雨夜合闸，天亮无事 — planted（ch8 门外无人，空间自己完成了绝育，电表还在转）
+#### 第 12 章首埋（1 条）
+- [`all-blind-dark-zone`](threads/all-blind-dark-zone.md) `663` 座三套全瞎的死沉炭黑盲区 — **planted（ch12 780 道百年悬案外围 `663` 座令 `Vega`、`1 号平环`、`3 号三叶结` 三套全瞎，林德红铅笔圈边沿）**
 
-### 第 9 章（第三卷）新增（3 条）
+---
 
-- [`earth-physics-fail`](threads/earth-physics-fail.md) 十二段地球实拍考试集体失败 — planted（ch9 37 具静态死标本纯前向全灭，1 号 11.4%、3 号 <5%；ch10 与 99.98% 并置对照）
-- [`lakeside-array-drive`](threads/lakeside-array-drive.md) 冷湖原始阵列硬盘与老 SAS 转接盒 — **resolved（ch11 全量在站里保住；ch12 全量跑完 17 小时盲测出图）**
-- [`midnight-format-deadline`](threads/midnight-format-deadline.md) 今天中午十二点的清库死线 — **resolved（ch11 11:40 拔专线、11:58 赶心跳锁闸前启动；ch12 07:50 传真责令说明、08:00 换班确认「链路中断」）**
+## V2 全局同步铁律（巡检红线）
 
-### 第 10 章（第三卷）新增（3 条）
-
-- [`green-light-west`](threads/green-light-west.md) 平环对西侧十五亿光年亮绿灯 99.98% — **resolved（ch10 99.98%；ch11 2012 废片再验；ch12 3.0–4.5 亿光年东西同红移双盲揭盲＋十五年坏点图层重叠暗红区）**
-- [`trefoil-northeast`](threads/trefoil-northeast.md) 三叶结对盘尾东北天区 99.95% — **resolved（ch10 99.95%；ch11 挂入阵列；ch12 东北角 30 亿光年出头亮起几格琥珀，陈景明红铅笔圈其与漆黑交界外沿）**
-- [`three-walls-pipeline`](threads/three-walls-pipeline.md) 三双手接在同一根数据线上 — **reinforced（ch11 四双手高原机房启动盲测；ch12 通宵协作放油水、排划痕、揭盲、28 张 A3 拼满北墙）**
-
-### 第 11 章（第三卷）新增（5 条）
-
-- [`plate-tare-blindspot`](threads/plate-tare-blindspot.md) 仪器去皮归零（望远镜近邻星光零点） — **reinforced（ch11 去皮秤演示；ch12 未归零盲测实测出东西蓝红界线与坏点重叠）**
-- [`half-twist-filter`](threads/half-twist-filter.md) 人脑与地球 AI 的半扭环滤镜 — **reinforced（ch11「我也擦了十五年」；ch12 陈景明下意识先指左顿住改指右、苏漫「它错了，而且错得跟人一样」）**
-- [`eighty-myriad-blind-test`](threads/eighty-myriad-blind-test.md) 八十万星系未归零全量盲测 — **resolved（ch11 启动；ch12 历时 17 小时于 05:05 收尾，90 度转纸排滚筒划痕，06:35 双盲揭盲，28 张 A3 拼满北墙）**
-- [`chen-fifteen-years`](threads/chen-fifteen-years.md) 陈景明的十五年 — **reinforced（ch11 正式出场；ch12 揭盲、收 07:50 传真折进口袋、红铅笔圈东北边沿：「我把这十五年没敢说的话，一次说完」）**
-- [`zhou-signature`](threads/zhou-signature.md) 周野的清库单签字 — **reinforced（ch11 签字揽责；ch12 07:50 台部传真「清库异常，责令说明」、08:00 换班确认「链路中断」）**
-
-### 第 12 章（第三卷）新增（1 条）
-
-- [`all-blind-dark-zone`](threads/all-blind-dark-zone.md) 全瞎漆黑盲区 — **planted（ch12 盲测残图外围大片实打实测到星系却三套模型全红全瞎的死沉炭黑区，严格区别于东侧 20 亿光年外无底片留白）**
-
-## 使用提示
-
-- 新建页面先复制对应模板（章节包用 `chapter-briefs/_template.md`）。
-- 页面字段见 `SCHEMA.md`；漏字段按巡检 error 处理。
-- 改 schema 层或 wiki 层一律先出「变更提案表」，总编确认后才落笔（见 `AGENTS.md` 第二节）。
-- 冲突保留两边原文并标注，不覆盖。
-- **Combo B 硬铁律（绝对口径）**：
-  1. **硬件绝育＋静态死标本**：第 8 章 16 卡限步长跑完 41 只成形，24 卡撤步长锁零数据自由演化惨败——4 只散成灰，其余活体扭回半扭环；林舟回滚两分钟＋十七行强制正交投影铁箍锁死梯度 `0.000000`，只留 **37 具不会思考、不能呼吸的静态死标本**（严禁把这 37 具写成自由活脑）。
-  2. **彻底不可知论**：全书严禁把「气泡」工作假说或任何宇宙学边界写成上帝视角确凿定论；第 12 章零「气泡」字样，只量出深蓝 / 犬牙灰带 / 暗红 / 30 亿+东北几格琥珀 / 东侧 20 亿外缺底片留白 / 外围大片实测星系三套全红全瞎的死沉炭黑盲区；第 13 章四假说冷冷并置，永不可证实亦不可证伪。
-- **身份标签纪律**：正文事实 / 正式设定可当硬事实；人物认知不得被下游写成客观真相。
-- **数字纪律**：99.98% 只给 1 号平环标本对西侧；99.95% 只给 3 号三叶结标本对盘尾东北段；99.99% 仍是脑底片同构率；ch11–ch12 不出现任何新吻合度百分比（80 万为星系计数，3.0–4.5 亿 / 3.8 亿 / 20 亿 / 30 亿出头均为光年距离，17 小时为跑批时长，28 张为 A3 拼图张数）。
+1. **零物理异象 & 去圣物化**：全书严禁任何宏观天体异象、高原光学观测、生物大分子手性折叠、伪造超高同构百分比、慢速无创脑扫描或急性生理出血！终极涟漪只落在超越时空的纯粹数学公理边界与废纸篓初等桥砖上。
+2. **双主线咬死**：主线一（`0.94` 同构 + `#EU-09` 跨厂翻面与死标本母机风险 + 社会被替代恐慌 → 移植 `Vega-8` 死区结痂为 `24KB` 全球熔断电网 + 芯片微码锁）；主线二（不信同构求证 → 硬件绝育破灭含义 A + 三秒无感纠偏与 `2,000 / 114 / 3 / 663` 版图引爆深渊怀疑 → 第五卷销毁母机、拆散单步公开 `bridges_117.txt` + `tinycheck.c` 清醒接受）。
+3. **关键数字零漂移**：`8` 例临床颅内微电极库、缠绕数 `1`、相关性 `0.94`；买断款 `124,000.00` 元（8 万押金 + 1.2 万房租 + 3.2 万电卡，卡剩 `36,000`）；野生小网 `72` 小时；`Helios-Open` 剪环 `17` 行脚本、松手 `17 分 08 秒` 拧回；熔断补丁 `24KB`（`0.05` 秒拦截）；沈怀安冰美式 `14:05`、三甲主任 `7` 人中 `6` 人盲签；矿卡 `24` 张（`41` 成形 / `4` 散 / `37` 具静态死标本，地球测试 `11.4%`）；初传 `19` 道孤立猜想、`14` 步初等证明、活脑 `3` 秒无感纠偏；`300` 行 `tinycheck.c`（2006 年）、拔纤抢最后 `20` 分钟；`28` 张 A3 版图 = 深蓝 `2,000` + 暗红 `114` + 琥珀 `3` + 炭黑 `663`（合计 `780` 道悬案，`114 + 3 = 117` 道告破）。
