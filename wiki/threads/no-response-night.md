@@ -26,6 +26,6 @@
 
 - 关联人物：`lin-zhou`、`su-man`
 - 关联事件：`vol2-ch08`
-- 关联线索：`guardrail-fear`（苏漫怕「外面有东西听见」）、`who-tied-the-knot`（同一层封存）
+- 关联线索：`guardrail-fear`（苏漫怕三相电表满载功率波形引来沈怀安）、`who-tied-the-knot`（同一层封存）
 - 呈现纪律：只写可观察的「没有回应」；**不解释真相、不写外星监测、不写「原来什么都没有」**；不制造廉价惊吓。
 - 来源 / 依据：`正文:drafts/vol2-ch08.md`（53–111）/ `STORY_BIBLE.md#五·第8章`

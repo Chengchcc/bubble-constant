@@ -20,7 +20,7 @@
 
 ### 第 1 章已埋（8 条，状态随第2–11章推进）
 
-- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch11 苏漫一句「人脑和地球 AI 的潜空间都拧着半圈」；不出现 99.99%）**
+- [`latent-space-half-twist`](threads/latent-space-half-twist.md) 单向半扭环 — **reinforced（ch11 苏漫一句「我们训了三十七只，只有没拧过的平环能对上」；不出现 99.99%）**
 - [`topology-99-99`](threads/topology-99-99.md) 拓扑同构率 99.99% — reinforced（ch4；ch10/ch11 不动，与 99.98/99.95 严格区分）
 - [`buyout-124000`](threads/buyout-124000.md) 十二万四买断津贴 — **reinforced（ch11 油 480＋过路费 127＋油钱氧气一千出头；卡里仍 36,000）**
 - [`unknown-call-0005`](threads/unknown-call-0005.md) 凌晨 00:05 陌生来电 — resolved（ch2）
@@ -64,7 +64,7 @@
 ### 第 7 章（第二卷）新增（3 条）
 
 - [`off-grid-rsi`](threads/off-grid-rsi.md) 脱轨拓扑 RSI — **resolved（ch8 八代跑完；ch11 1/3 号权重进入高原盲测）**
-- [`mining-rig-cluster`](threads/mining-rig-cluster.md) 城北二手矿场显卡阵列 — **reinforced（ch11 01:00 雨夜离场，场地只剩薄水）**
+- [`mining-rig-cluster`](threads/mining-rig-cluster.md) 城北二手矿场显卡阵列 — **reinforced（ch11 01:30 雨夜离场，场地只剩薄水）**
 - [`su-man-free-will`](threads/su-man-free-will.md) 苏漫「人不能被拴死在一根绳结上」 — **reinforced（ch11 拔线/点勾/挂 3 号；信念未加冕）**
 
 ### 第 8 章（第二卷）新增（3 条）
@@ -76,8 +76,8 @@
 ### 第 9 章（第三卷）新增（3 条）
 
 - [`earth-physics-fail`](threads/earth-physics-fail.md) 十二段地球实拍考试集体失败 — planted（ch9，1 号 11.4%/无一过线；ch11 不动）
-- [`lakeside-array-drive`](threads/lakeside-array-drive.md) 冷湖原始阵列硬盘与旧阵列柜接口 — **resolved（ch11 全量在站里保住；盘里最后一段使命完成）**
-- [`midnight-format-deadline`](threads/midnight-format-deadline.md) 今天中午十二点的清库死线 — **resolved（ch11 11:40 拔专线、12:00 脚本进不来，全量保住）**
+- [`lakeside-array-drive`](threads/lakeside-array-drive.md) 冷湖原始阵列硬盘与老 SAS 转接盒 — **resolved（ch11 全量在站里保住；盘里最后一段使命完成）**
+- [`midnight-format-deadline`](threads/midnight-format-deadline.md) 今天中午十二点的清库死线 — **resolved（ch11 11:40 拔专线、赶 12:00 心跳锁闸前启动盲测，全量保住）**
 
 ### 第 10 章（第三卷）新增（3 条）
 
@@ -99,5 +99,5 @@
 - 页面字段见 `SCHEMA.md`；漏字段按巡检 error 处理。
 - 改 schema 层或 wiki 层一律先出「变更提案表」，总编确认后才落笔（见 `AGENTS.md` 第二节）。
 - 冲突保留两边原文并标注，不覆盖。
-- **身份标签纪律**：正文事实 / 正式设定可当硬事实；人物认知（周野「没被拧过」、苏漫「长出来的」、陈景明「本地拧着半圈」、苏漫「潜空间都拧着半圈」）不得被下游写成客观真相。
-- **数字纪律**：99.98% 只给 1 号对西侧；99.95% 只给 3 号对盘尾东北段；99.99% 仍是脑底片同构率；**ch11 不出现任何新百分比**（80 万是星系计数，不是吻合度；1 号跑 2012 废片只写线压线、复跑不变、误差落定标表最后一格）。
+- **身份标签纪律**：正文事实 / 正式设定可当硬事实；人物认知（周野「图反了/没拧过」、苏漫「长出来的」、陈景明「本地拧着半圈」、苏漫「只有没拧过的平环能对上」）不得被下游写成客观真相。
+- **数字纪律**：99.98% 只给 1 号对西侧；99.95% 只给 3 号对盘尾东北段；99.99% 仍是脑底片同构率；**ch11 不出现任何新百分比**（80 万是星系计数，不是吻合度；1 号跑 2012 废片只写一纸一屏并排比对一分不差咬死、换起点复跑不变、残差停定标表底格）。
