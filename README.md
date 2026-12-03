@@ -8,7 +8,7 @@
 
 ## 目录导航
 
-### 正文连载（五卷十八章总纲，前十三章同步中）
+### 正文连载（五卷十八章总纲，前十四章同步中）
 
 - **第一卷：水面下的半扭环**
   - [第一章　十二万四千块的买断津贴](drafts/vol1-ch01.md)
@@ -27,13 +27,14 @@
   - [第十二章　墙上裂开的版图](drafts/vol3-ch12.md)
 - **第四卷：怀疑的深渊与最优牢笼**
   - [第十三章　四把量断的尺子](drafts/vol4-ch13.md)
-  - （第 14–15 章 · 详见 [`STORY_BIBLE.md`](STORY_BIBLE.md)）
+  - [第十四章　纸环上的蚂蚁](drafts/vol4-ch14.md)
+  - （第 15 章 · 详见 [`STORY_BIBLE.md`](STORY_BIBLE.md)）
 - **第五卷：接受与微光**（第 16–18 章 · 详见 [`STORY_BIBLE.md`](STORY_BIBLE.md)）
 
 ### 设定与多智能体协作工程体系
 
 - [STORY_BIBLE.md](STORY_BIBLE.md) —— V2 终版唯一事实源：双主线死锁引擎、五卷十八章执行细纲、零门槛日常转译词典与防崩铁律
-- [wiki/index.md](wiki/index.md) —— 动态世界状态机（中欧双城 8 张人物档案、13 章事件时间线、40 条核心线索状态机）
+- [wiki/index.md](wiki/index.md) —— 动态世界状态机（中欧双城 8 张人物档案、14 章事件时间线、41 条核心线索状态机）
 - [wiki/visual-bible.md](wiki/visual-bible.md) —— 视觉设定集（核心角色立绘 + 5 张关键情节概念剧照 + [20s 院线级五幕概念预告片（Seedance 2.5）](assets/scenes/trailer-bubble-constant-20s.mp4) + [即梦在线画布](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
 - [style/contract.md](style/contract.md) —— 团队文风契约与六层遥测硬指标
 - [AGENTS.md](AGENTS.md) & [SCHEMA.md](SCHEMA.md) —— 多智能体分层读写权限与数据模板定义
