@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:31:21.704Z",
+  "updatedAt": "2026-12-03T17:21:27.202Z",
   "baselineChapter": "vol1-ch01",
   "chapters": [
     {
@@ -320,6 +320,26 @@
         "ba": 6,
         "ta": 0,
         "xiang": 0
+      }
+    },
+    {
+      "chapterId": "vol5-ch17",
+      "chars": 4222,
+      "paras": 68,
+      "avgPara": 62.1,
+      "avgSent": 30.5,
+      "stdSent": 26.8,
+      "dialogParaPct": 44.1,
+      "sensoryPer1k": {
+        "visual": 24.1,
+        "auditory": 7.2,
+        "tactile": 9.4
+      },
+      "westernized": {
+        "bei": 1,
+        "ba": 7,
+        "ta": 0,
+        "xiang": 2
       }
     }
   ]

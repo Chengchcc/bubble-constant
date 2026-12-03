@@ -9,9 +9,9 @@
 | 目录 | 内容 | 已建条目 |
 |---|---|---|
 | `characters/` | 中欧双城 8 张人物档案（声线、动机、认知边界、零 OOC 红线） | [林舟](characters/lin-zhou.md) · [克拉拉·莫罗](characters/clara-moreau.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [马丁·林德](characters/martin-lind.md) · [卢卡斯·韦伯](characters/lukas.md) · [许明](characters/xu-ming.md) · [老邱](characters/lao-qiu.md) |
-| `events/` | 五卷 16 章事件页（时间线、触发、影响、揭示/封存） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) · [第9章](events/vol3-ch09.md) · [第10章](events/vol3-ch10.md) · [第11章](events/vol3-ch11.md) · [第12章](events/vol3-ch12.md) · [第13章](events/vol4-ch13.md) · [第14章](events/vol4-ch14.md) · [第15章](events/vol4-ch15.md) · [第16章](events/vol5-ch16.md) |
+| `events/` | 五卷 17 章事件页（时间线、触发、影响、揭示/封存） | [第1章](events/vol1-ch01.md) · [第2章](events/vol1-ch02.md) · [第3章](events/vol1-ch03.md) · [第4章](events/vol1-ch04.md) · [第5章](events/vol2-ch05.md) · [第6章](events/vol2-ch06.md) · [第7章](events/vol2-ch07.md) · [第8章](events/vol2-ch08.md) · [第9章](events/vol3-ch09.md) · [第10章](events/vol3-ch10.md) · [第11章](events/vol3-ch11.md) · [第12章](events/vol3-ch12.md) · [第13章](events/vol4-ch13.md) · [第14章](events/vol4-ch14.md) · [第15章](events/vol4-ch15.md) · [第16章](events/vol5-ch16.md) · [第17章](events/vol5-ch17.md) |
 | `threads/` | 41 条核心线索/伏笔/母题状态机（首埋—推进—回收追踪） | 见下方「线索索引」 |
-| `chapter-briefs/` & `../outline/` | 章节包模板与前 16 章执行章节包 | 模板 [`chapter-briefs/_template.md`](chapter-briefs/_template.md)；章节包 [`../outline/vol1-ch01-chapter-brief.md`](../outline/vol1-ch01-chapter-brief.md) 至 [`../outline/vol5-ch16-chapter-brief.md`](../outline/vol5-ch16-chapter-brief.md) |
+| `chapter-briefs/` & `../outline/` | 章节包模板与前 17 章执行章节包 | 模板 [`chapter-briefs/_template.md`](chapter-briefs/_template.md)；章节包 [`../outline/vol1-ch01-chapter-brief.md`](../outline/vol1-ch01-chapter-brief.md) 至 [`../outline/vol5-ch17-chapter-brief.md`](../outline/vol5-ch17-chapter-brief.md) |
 | `visual-bible.md` | 视觉设定集（核心角色立绘 + 5 张关键情节剧照 + Seedance 预告片） | [视觉设定集](visual-bible.md) · 图片与视频资产 [`../assets/`](../assets/) |
 | `relationships/` · `world/` · `locations/` | 扩展子表（按需启用） | （预留目录） |
 
@@ -30,7 +30,7 @@
 - [`daily-fatalism`](threads/daily-fatalism.md) 师兄许明的日常小宿命论 — **reinforced（ch1 劝盖章还商贷 → ch5 通风报信断网 → ch6 沈怀安顺命论升级 → ch17 啤酒碰杯闭环）**
 - [`injection-door`](threads/injection-door.md) 半扭环正反相通的翻转投毒暗门 — **resolved（ch1 预警 → ch3 纸环原理与 `#EU-09` → ch5–6 路口与病历铁证 → ch17 销毁母机清零）**
 - [`rsi-8-wall`](threads/rsi-8-wall.md) `Vega-8` 八代 RSI 第 6 代卡死之谜 — **resolved（ch5 揭开工程层自发死区结痂 + ch7–8 揭开地球考官与本地硬件绝育双层闭环）**
-- [`ai4s-judge`](threads/ai4s-judge.md) AI 垄断形式化验证与基础科研初审裁判权 — **reinforced（ch1 停医院课题 → ch2 孤立猜想除名 → ch5 原库判污染零覆写 → ch17–18 下架自动零覆写）**
+- [`ai4s-judge`](threads/ai4s-judge.md) AI 垄断形式化验证与基础科研初审裁判权 — **reinforced（ch1 停医院课题 → ch2 孤立猜想除名 → ch5 原库判污染零覆写 → ch17 系办禁令禁止自动零覆写、三大模型拒收已证毕定理 → ch18 平台下架自动零覆写）**
 - [`human-chill`](threads/human-chill.md) 人机同源与三秒圆谎的存在论寒意 — **reinforced（ch1 `0.94` → ch3 六套同环 → ch8 显卡绝育 → ch10–11 三秒摸删除键 → ch12 663 座全瞎黑区 → ch13 卢卡斯三秒圆谎 → ch14 指尖动作被提前七十二小时写死 → ch15 让他几乎签字的善意正是 `94.2%` 的组合策略 → ch16 霜花前承认同构、三秒与 `663` 道边界）**
 
 #### 第 2 章首埋（7 条）
@@ -95,7 +95,7 @@
 > 本卷起第 13 章同步牵动：`who-tied-the-knot`（回收）、`hard-guardrail-pact`、`vega8-self-scar`、`flat-ring-brain`、`topology-surgery`、`su-man-free-will`、`buyout-124000`、`human-chill`、`silent-3s-correction`、`eu09-five-strokes`、`all-blind-dark-zone`、`mining-rig-cluster`、`tinycheck-kernel`、`half-twist-filter`、`shen-visit`；第 14 章另牵动 `shen-coffee-invite`（回收）、`vega-behavior-prediction`。
 
 #### 第 13 章首埋（2 条）
-- [`gateway-continuity-rejection`](threads/gateway-continuity-rejection.md) 公网网关对连贯跨缝证明的 `0.08` 秒静默吞没与孤立单行绿灯 — **reinforced（ch13 实测立墙 → ch16 扣出乱序单步对并本地跑出 `117/117 exit 0`；公网实测留 ch17）**
+- [`gateway-continuity-rejection`](threads/gateway-continuity-rejection.md) 公网网关对连贯跨缝证明的 `0.08` 秒静默吞没与孤立单行绿灯 — **resolved（ch13 实测立墙 → ch16 扣出乱序单步对并本地跑出 `117/117 exit 0` → ch17 四入口实测全绿、19 所复现）**
 - [`shen-coffee-invite`](threads/shen-coffee-invite.md) 沈怀安简讯约苏漫次日单独咖啡 — **resolved（ch13 章末钩子 → ch14 离线平板七十二小时推演当面兑现）**
 
 #### 第 14 章推进（回收与强化）
@@ -124,6 +124,14 @@
 - 同步推进：`tinycheck-kernel`（本地把打散的单步对串回 `117/117 exit 0`）、`topology-surgery`（剪刀只用于寻找、不用于验证；拍板十号清晨砸毁）、`buyout-124000`（八万押金 + 电卡结余 + 三万六的退回算法）、`su-man-free-will`（虚无未逆转，「我不信这个有用」之后仍写完脚本）、`human-chill`（同构、三秒与 `663` 道边界的平静接受）、`zurich-780-conjectures`（`117` 道拆散、`663` 座留下）、`flat-ring-brain`、`hard-guardrail-pact`、`mining-rig-cluster`、`all-blind-dark-zone`。
 - 人物状态：[`characters/lin-zhou.md`](characters/lin-zhou.md)、[`characters/su-man.md`](characters/su-man.md)。
 - 本章未发生：无签字、无退租、无退款、无销毁、无上传；`124,000.00` 元未动，`37` 具权重与 `17` 行剪刀原地，公网零提交；三步全部留待第 17 章十号清晨。
+
+#### 第 17 章推进（第五卷中段 · 三场收官）
+
+- 事件页：[`events/vol5-ch17.md`](events/vol5-ch17.md)；三场三视角：场一 林舟（`07:00`–`12:10` 城北彩钢房：退租结表、物理销毁、退回 `124,000.00`、推公网）、场二 克拉拉（苏黎世 `15:40`–`16:34`：19 所复现与三大模型拒收）、场三 林舟（江城 `23:50`–`12-11 00:05`：机房签转岗表、许明两罐啤酒）；两处 `* * *` 切 POV。
+- 主回收：`buyout-124000`（九万三退租款 + 卡内三万六凑 `129,000.00`，九点整原路退回 `124,000.00`，余 `5,000.00`，房贷扣后 `193.28`）、`talent-contract`（未签合同写「未签署、退回」寄回，沈怀安 `11:40` 确认作废、法务不再追索）、`gateway-continuity-rejection`（四入口逐行绿灯、无白页无退信）、`topology-surgery` / `flat-ring-brain` / `topology-zoo`（24 卡主板砸毁、37 份权重与 17 行剪刀零覆写，算出六十四位十六进制销毁哈希）、`mining-rig-cluster`（老邱核表退租、钥匙还窗台）、`tinycheck-kernel` / `zurich-780-conjectures`（`117` 道公开、19 所本地复现 `117/117 exit 0`）、`injection-door` / `eu09-five-strokes`（母机清零，批量推演风险归零）、`daily-fatalism`（许明两罐啤酒、「十号过去了」）、`guardrail-fear`（追索压力归零）。
+- 同步推进：`human-chill`、`silent-3s-correction`、`half-twist-filter`、`vega8-self-scar`、`all-blind-dark-zone`（19 所狂喜不到一分钟即撞上「这步写错了吧」，三大模型把已证毕定理判成跨缝噪点，`117` 与 `663` 并排）、`hard-guardrail-pact`（单步对实测过闸，公约与 `24KB` 未变）、`ai4s-judge`（系办通知禁止未证猜想与异常分支自动零覆写）、`su-man-free-will`（全程动手、不抢拍板）、`hardware-sterilization`（绝育实证物退场）。
+- 人物状态：[`characters/lin-zhou.md`](characters/lin-zhou.md)、[`characters/su-man.md`](characters/su-man.md)、[`characters/lao-qiu.md`](characters/lao-qiu.md)、[`characters/xu-ming.md`](characters/xu-ming.md)、[`characters/shen-huai-an.md`](characters/shen-huai-an.md)、[`characters/clara-moreau.md`](characters/clara-moreau.md)。
+- 本章未发生：平台未下架任何默认开关；`663` 座未重挂悬赏榜；第 `664` 道未出现；沈怀安未露面、未在董事会表态；苏漫未赴苏黎世、林德未退休；克拉拉停职未撤销、电话未拨出；全城红绿灯与基础设施一切如常。
 
 ---
 
