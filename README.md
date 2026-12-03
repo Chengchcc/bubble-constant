@@ -19,7 +19,7 @@
   - [第五章　高压电网与烧焦的树尖](drafts/vol2-ch05.md)
   - [第六章　解不开的婴儿床护栏](drafts/vol2-ch06.md)
   - [第七章　换掉考官的叛逆](drafts/vol2-ch07.md)
-  - [第八章　地下室里的拓扑动物园](drafts/vol2-ch08.md)
+  - [第八章　铁皮屋里的拓扑动物园](drafts/vol2-ch08.md)
 - **第三卷：废纸篓里的桥砖与裂开的版图**
   - [第九章　废铁与废稿的雨夜](drafts/vol3-ch09.md)
   - [第十章　平环亮起绿灯](drafts/vol3-ch10.md)
@@ -51,8 +51,8 @@
 </table>
 
 <p align="center">
-  <img src="assets/scenes/ch08-topology-zoo.jpg" alt="第8章·地下室里的拓扑动物园" width="100%" /><br/>
-  <sub>第二卷第 8 章 · 地下室里的拓扑动物园（城北彩钢房 24 张裸板老矿卡与 37 具锁死梯度的静态数学死标本）</sub>
+  <img src="assets/scenes/ch08-topology-zoo.jpg" alt="第8章·铁皮屋里的拓扑动物园" width="100%" /><br/>
+  <sub>第二卷第 8 章 · 铁皮屋里的拓扑动物园（城北彩钢房 24 张裸板老矿卡与 37 具锁死梯度的静态数学死标本）</sub>
 </p>
 
 <p align="center">
