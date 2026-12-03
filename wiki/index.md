@@ -7,7 +7,7 @@
 
 | 目录 | 内容 | 已建条目 |
 |---|---|---|
-| `characters/` | 人物档案（声线、动机、认知边界、弧光） | [林舟](characters/lin-zhou.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [周野](characters/zhou-ye.md) · [唐棠](characters/tang-tang.md) · [陈景明](characters/chen-jingming.md) |
+| `characters/` | 人物档案（声线、动机、认知边界、弧光） | [林舟](characters/lin-zhou.md) · [苏漫](characters/su-man.md) · [沈怀安](characters/shen-huai-an.md) · [周野](characters/zhou-ye.md) · [唐棠](characters/tang-tang.md) · [陈景明](characters/chen-jingming.md) · [马丁·林德](characters/martin-lind.md) |
 | `relationships/` | 人物关系（关系网、张力、变化） | （待建） |
 | `world/` | 世界观（设定、规则、术语、常识） | （待建） |
 | `locations/` | 地点（地理、场景、空间锚点） | （待建） |
