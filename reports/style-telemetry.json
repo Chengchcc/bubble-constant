@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-03T07:31:50.549Z",
+  "updatedAt": "2026-12-03T07:36:34.049Z",
   "baselineChapter": "vol1-ch01",
   "chapters": [
     {
       "chapterId": "vol1-ch01",
-      "chars": 4398,
-      "paras": 54,
-      "avgPara": 81.4,
+      "chars": 4337,
+      "paras": 53,
+      "avgPara": 81.8,
       "avgSent": 32.6,
-      "stdSent": 20.7,
-      "dialogParaPct": 37,
+      "stdSent": 20.8,
+      "dialogParaPct": 37.7,
       "sensoryPer1k": {
-        "visual": 19.6,
-        "auditory": 6.2,
-        "tactile": 8.2
+        "visual": 19.3,
+        "auditory": 6.1,
+        "tactile": 8.4
       },
       "westernized": {
         "bei": 2,
-        "ba": 2,
-        "ta": 1,
+        "ba": 1,
+        "ta": 0,
         "xiang": 4
       }
     },
@@ -44,16 +44,16 @@
     },
     {
       "chapterId": "vol1-ch03",
-      "chars": 3963,
+      "chars": 3875,
       "paras": 50,
-      "avgPara": 79.3,
-      "avgSent": 35.7,
-      "stdSent": 19.5,
+      "avgPara": 77.5,
+      "avgSent": 35.6,
+      "stdSent": 19.7,
       "dialogParaPct": 44,
       "sensoryPer1k": {
-        "visual": 29.8,
-        "auditory": 6.6,
-        "tactile": 12.6
+        "visual": 30.4,
+        "auditory": 6.8,
+        "tactile": 12.7
       },
       "westernized": {
         "bei": 1,
@@ -64,16 +64,16 @@
     },
     {
       "chapterId": "vol1-ch04",
-      "chars": 3959,
+      "chars": 3960,
       "paras": 50,
       "avgPara": 79.2,
-      "avgSent": 35.7,
-      "stdSent": 21.1,
+      "avgSent": 35.3,
+      "stdSent": 20.4,
       "dialogParaPct": 42,
       "sensoryPer1k": {
-        "visual": 33,
-        "auditory": 7.9,
-        "tactile": 12.9
+        "visual": 34.2,
+        "auditory": 7.8,
+        "tactile": 13
       },
       "westernized": {
         "bei": 0,
@@ -124,16 +124,16 @@
     },
     {
       "chapterId": "vol2-ch07",
-      "chars": 5010,
+      "chars": 4974,
       "paras": 78,
-      "avgPara": 64.2,
-      "avgSent": 31.3,
-      "stdSent": 17.5,
+      "avgPara": 63.8,
+      "avgSent": 31.1,
+      "stdSent": 16.7,
       "dialogParaPct": 51.3,
       "sensoryPer1k": {
-        "visual": 29,
-        "auditory": 6.8,
-        "tactile": 10.7
+        "visual": 29.1,
+        "auditory": 6.9,
+        "tactile": 11.1
       },
       "westernized": {
         "bei": 0,
