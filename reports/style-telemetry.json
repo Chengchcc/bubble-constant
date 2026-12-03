@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:27:46.983Z",
+  "updatedAt": "2026-12-03T02:21:01.669Z",
   "baselineChapter": "vol1-ch01",
   "chapters": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "chapterId": "vol1-ch04",
-      "chars": 3564,
+      "chars": 3563,
       "paras": 49,
       "avgPara": 72.7,
       "avgSent": 33.6,
@@ -84,36 +84,36 @@
     },
     {
       "chapterId": "vol2-ch05",
-      "chars": 3845,
-      "paras": 53,
-      "avgPara": 72.5,
-      "avgSent": 32.4,
-      "stdSent": 15.8,
-      "dialogParaPct": 47.2,
+      "chars": 3940,
+      "paras": 54,
+      "avgPara": 73,
+      "avgSent": 33,
+      "stdSent": 16.7,
+      "dialogParaPct": 46.3,
       "sensoryPer1k": {
-        "visual": 25.8,
-        "auditory": 8.2,
-        "tactile": 18.8
+        "visual": 26.2,
+        "auditory": 8,
+        "tactile": 18.3
       },
       "westernized": {
         "bei": 0,
-        "ba": 1,
+        "ba": 2,
         "ta": 0,
         "xiang": 2
       }
     },
     {
       "chapterId": "vol2-ch06",
-      "chars": 4811,
+      "chars": 4849,
       "paras": 63,
-      "avgPara": 76.4,
-      "avgSent": 32.6,
-      "stdSent": 15.9,
+      "avgPara": 77,
+      "avgSent": 32.9,
+      "stdSent": 16.2,
       "dialogParaPct": 49.2,
       "sensoryPer1k": {
-        "visual": 24.5,
-        "auditory": 5.8,
-        "tactile": 9.3
+        "visual": 24.2,
+        "auditory": 5.7,
+        "tactile": 9.2
       },
       "westernized": {
         "bei": 0,
@@ -204,16 +204,16 @@
     },
     {
       "chapterId": "vol3-ch11",
-      "chars": 5024,
+      "chars": 5069,
       "paras": 61,
-      "avgPara": 82.4,
-      "avgSent": 28.6,
-      "stdSent": 16.4,
+      "avgPara": 83.1,
+      "avgSent": 28.8,
+      "stdSent": 16.6,
       "dialogParaPct": 36.1,
       "sensoryPer1k": {
-        "visual": 24.8,
-        "auditory": 9.9,
-        "tactile": 9.7
+        "visual": 24.6,
+        "auditory": 9.8,
+        "tactile": 9.6
       },
       "westernized": {
         "bei": 0,
