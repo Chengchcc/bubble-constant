@@ -250,13 +250,20 @@ for (const full of targetFiles) {
     /(?:咆哮|怒吼|冷笑|苦笑|反诘|揶揄|喃喃|厉声|叹息|尖叫|低吼)道|地(?:说道|问道|答道|喊道)/,
     true,
   );
+  const semicolons = scan(/；/, false);
+  const adjacentQuotes = scan(/」\s*「|”\s*“/, false);
 
   const dialogIThink: Hit[] = [];
   const asYouKnowBob: Hit[] = [];
   const longQuotes: Hit[] = [];
+  const longSents: Hit[] = [];
   for (let i = 0; i < lines.length; i++) {
     const line = (lines[i] ?? '').trim();
     if (!line || line.startsWith('#') || isSceneBreak(line)) continue;
+    for (const part of line.split(/[。！？!?…]+/)) {
+      const cjk = countCjk(part);
+      if (cjk > 95) longSents.push({ line: i + 1, match: `${cjk}字` });
+    }
     for (const m of line.matchAll(/「([^」]+)」|“([^”]+)”/g)) {
       const q = m[1] ?? m[2] ?? '';
       const qLen = countCjk(q);
@@ -310,6 +317,21 @@ for (const full of targetFiles) {
       name: '抢戏副词对话标签',
       pass: fancyTags.length === 0,
       detail: `${fancyTags.length}/0 ${fancyTags.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '分号防硬拼(<=10)',
+      pass: semicolons.length <= 10,
+      detail: `${semicolons.length}/10`,
+    },
+    {
+      name: '单段多人台词堆叠(」「==0)',
+      pass: adjacentQuotes.length === 0,
+      detail: `${adjacentQuotes.length}/0 ${adjacentQuotes.map((h) => `L${h.line}`).join(',')}`,
+    },
+    {
+      name: '超长句墙(>95字==0)',
+      pass: longSents.length === 0,
+      detail: `${longSents.length}/0 ${longSents.map((h) => `L${h.line}(${h.match})`).join(',')}`,
     },
   ];
 
