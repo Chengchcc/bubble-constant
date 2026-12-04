@@ -1,0 +1,6 @@
+{
+  "checkedAt": "2026-12-04T03:22:41.198Z",
+  "hasHumanQuestions": true,
+  "reportPath": "reports/continuity-latest.md",
+  "humanQuestions": "Q1（设定层事实冲突，待裁决）：STORY_BIBLE.md:115 与 wiki/events/vol3-ch10.md 写「距次日正午十二点覆写剩不到七小时」；正文 vol3-ch10.md:3 起于 23:42（苏黎世 16:42）、:51 已 17:30，vol3-ch11.md:1 次日 11:20 离正午 40 分钟，实际约 18.5 小时。行动：设定 Agent/总编修订 Bible 第 10 章细纲与事件卡时间估算（改「约十八小时」或删除），并把事件卡地点「克拉拉办公室」改为「克拉拉公寓」；正文无需改。\n\nQ2（schema 口径统一，待裁决）：STORY_BIBLE.md §一/§二/§三/§五 与 wiki/threads/tinycheck-kernel.md 写 300 行，§四·第16章写 304 行；outline 章节包规定第五卷统一写「三百行」（对 304 的口语取整），并称「若总编统一为 304 只改 schema 层」。行动：总编裁定 canonical（建议精确 304 行、第五卷口语「三百行」），一次性回写 Bible 与 thread 的 300 行表述，终止 300/304 混写；此项不阻塞正文。"
+}
