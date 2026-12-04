@@ -1,6 +1,6 @@
 # AGENTS.md —— 小说 Wiki 协作规则
 
-> 本仓库是《气泡常量》长篇的单一工作区：设定在 `wiki/`，正文在 `drafts/`，巡检输出在 `reports/`，权威依据在 `sources/` 与根目录 `STORY_BIBLE.md`。本文件规定【谁可以写什么】【信息怎么标身份】【冲突怎么处理】。任何 Agent 动笔前先读本文件。
+> 本仓库是《同构》（*Isomorphic*）长篇的单一工作区：设定在 `wiki/`，正文在 `drafts/`，巡检输出在 `reports/`，权威依据在 `sources/` 与根目录 `STORY_BIBLE.md`。本文件规定【谁可以写什么】【信息怎么标身份】【冲突怎么处理】。任何 Agent 动笔前先读本文件。
 
 ---
 

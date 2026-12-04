@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * Dual-Gate Chapter Verifier for《气泡常量》(`style_telemetry` + `writing-craft`).
+ * Dual-Gate Chapter Verifier for《同构》（Isomorphic）(`style_telemetry` + `writing-craft`).
  *
  * Runs both:
  *   1. 6-Layer Style & Anti-Westernized-CN Telemetry (21 checks from novel-chapter-pipeline)

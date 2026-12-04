@@ -1,4 +1,4 @@
-# 《气泡常量》（The Bubble Constant）
+# 《同构》（Isomorphic）
 
 > 零门槛硬科幻 × 跨国认知悬疑 × 存在主义哲思（决定论 ≠ 宿命论）
 

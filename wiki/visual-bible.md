@@ -8,7 +8,7 @@
 | 身份标签 | 正式设定（美术与视觉参考；含后续卷视觉概念，**严禁**将第 13–18 章未发生情节提前泄入前序章节包） |
 | 依据 | `STORY_BIBLE.md`（V2 终版） · `wiki/characters/*.md` |
 | 生成引擎 | 即梦 **Seedream 5.5 · 2K**（CrewDesk `美术设定` Worker 产出） |
-| 在线画布 | [《气泡常量》视觉设定集](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f) |
+| 在线画布 | [《同构》视觉设定集](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f) |
 | Canvas UUID | `8a9abb65-abf6-46a8-9a1e-5ee558552d9f` |
 
 ---
@@ -77,7 +77,7 @@
 ### 1. 院线级五幕概念预告片（20s · `m2v` 7 图多模态参考 · 主推）
 - **画布节点**：`node_77ms96cpz4`（[即梦在线画布预览](https://jimeng.jianying.com/ai-tool/ai-canvas/8a9abb65-abf6-46a8-9a1e-5ee558552d9f)）
 - **引用节点**：`node_0m6x0g0xqh`（Ch.1）· `node_az4yw3zzj9`（苏漫）· `node_7g3qyv00es`（沈怀安）· `node_sgw2v07xx7`（Ch.8）· `node_2af54nhcbe`（Ch.10）· `node_t8ewdwseqk`（Ch.12）· `node_4gnjpt1ayf`（Ch.16）
-- **V2 五幕剪辑对应**：`#RT-047` 警报与 `0.94` 半扭环叠合 → 苏漫粘纸环演示 `#EU-09` / 沈怀安合闸全球 `24KB` 熔断电网 → 暴雨夜 24 张老矿卡硬件绝育与 `1 号平环死标本` 跳出 `exit 0` 绿灯 → 苏黎世地下机房 28 张 A3 裂开的四色数学版图与 663 座炭黑全瞎深渊 → 寒夜六瓣霜花 + 黑屏银白片名《气泡常量》。
+- **V2 五幕剪辑对应**：`#RT-047` 警报与 `0.94` 半扭环叠合 → 苏漫粘纸环演示 `#EU-09` / 沈怀安合闸全球 `24KB` 熔断电网 → 暴雨夜 24 张老矿卡硬件绝育与 `1 号平环死标本` 跳出 `exit 0` 绿灯 → 苏黎世地下机房 28 张 A3 裂开的四色数学版图与 663 座炭黑全瞎深渊 → 寒夜六瓣霜花 + 黑屏银白片名《同构》。
 - **本地视频文件**：[`assets/scenes/trailer-bubble-constant-20s.mp4`](../assets/scenes/trailer-bubble-constant-20s.mp4)
 
 ### 2. 首尾帧概念先导片（8s · `first_last_frame`）
